@@ -7,7 +7,7 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [Mesa Pérez, Virginia](https://github.com/virmesper) | 10 |
-| [Moreno Moguel, Juan Antonio](https://github.com/nombredeusuariodegithub) | 10 |
+| [Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | 10 |
 | [Morgado Prudencio, Jose María](https://github.com/josemorgado) | 7 |
 | [Reyes Apresa, Mario](https://github.com/marioreyesapresa) | 9 |
 | [Sanchez Gómez, Paula](https://github.com/paulasanchezg) | 9 |
