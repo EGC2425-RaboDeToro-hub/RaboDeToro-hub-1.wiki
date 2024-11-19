@@ -1,52 +1,73 @@
 <br>
 <div align=center>
-<h1>Diario de Equipo</h1>
+<h1>Diario de Rabo-De-Toro-hub-1</h1>
 </div>
 <br>
 <div align=center>
-<img src="https://github.com/user-attachments/assets/2780ac75-1f64-48db-b317-0b2e3006e1d5" alt="image" width="600"/>
+<img src="https://github.com/user-attachments/assets/2780ac75-1f64-48db-b317-0b2e3006e1d5" alt="image" width="600"/><br>
+Evolución y Gestión de la Configuración<br>
+2024/2025<br><br><br>
 </div>
 
-Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo
+|Miembros del grupo|
+|-|
+|[Mesa Pérez, Virginia](https://github.com/virmesper)|
+|[Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel)|
+|[Morgado Prudencio, Jose María](https://github.com/josemorgado)|
+|[Reyes Apresa, Mario](https://github.com/marioreyesapresa)|
+|[Sanchez Gómez, Paula](https://github.com/paulasanchezg)|
+|[Suarez Linares, Paula María](https://github.com/pausualin)|<br>
 
-Nombre del proyecto, por ejemplo: Rabo-De-Toro-hub-1
-
-grupo 1
-Curso escolar: 2024/2025
-Evolución y Gestión de la Configuración
-Miembros del grupo:
-[Mesa Pérez, Virginia](https://github.com/virmesper)
-[Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel)
-[Morgado Prudencio, Jose María](https://github.com/josemorgado)
-[Reyes Apresa, Mario](https://github.com/marioreyesapresa)
-[Sanchez Gómez, Paula](https://github.com/paulasanchezg)
-[Suarez Linares, Paula María](https://github.com/pausualin)
-Resumen de total de reuniones empleadas en el equipo
-Total de reuniones: TR
-Total de reuniones presenciales: TRP
-Total de reuniones virtuales: TRV
-Total de tiempo empleado en reuniones presenciales: TTRP
-Total de tiempo empleado en reuniones virtuales: TTRP
-Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-
-ACTA 2024-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
-
-Asistentes: A, B, C
-
-Acuerdos tomados:
-
-Acuerdo 2024-01-01: redacción del acuerdo
-
-Acuerdo 2024-01-NN: redacción del acuerdo
+|Estadísticas|
+|-|
+|Total de reuniones: 3|
+|Total de reuniones presenciales: 2|
+|Total de reuniones virtuales: 1|
+|Total de tiempo empleado en reuniones presenciales: 1h 32min|
+|Total de tiempo empleado en reuniones virtuales: 0h 46min|
 
 
-ACTA 2024-02
+<h1>ACTAS</h1>
+<h2>ACTA 2024-01</h2>
 
-Asistentes: A, B, C
+Con motivo de iniciar el proyecto, tener acordado los miembros, las políticas a seguir y los Work Items que realizara cada miembro da lugar la primera reunion del equipo.
 
-Acuerdos tomados:
+Asistentes: Todos los miembros del equipo
 
-Acuerdo 2024-02-01: redacción del acuerdo
+Tipo: Presencial
 
-Acuerdo 2024-02-NN: redacción del acuerdo
+Acuerdos:
+| Acuerdo | Descripción |
+| ------------- | ------------- |
+|2024-01-01| Se acuerda la política de commits, código, ramas y pull requests. |
+|2024-01-02| Se concretan que Work Items se van a realizar y se le asigna a cada alumno un Work Item. |
+
+
+<h3>ACTA 2024-02</h3>
+
+Para llevar los documentos y tener en común las ideas para el M2 nos reunimos a través de discord, además de saber si alguno necesita ayuda con sus tareas o Work Items.
+
+Asistentes: Todos los miembros del equipo
+
+Tipo: Virtual
+
+Acuerdos:
+| Acuerdo | Descripción |
+| ------------- | ------------- |
+|2024-02-01 | Se cambian las políticas de commits y ramas para que sean más profesionales, generales y abarquen mas clase de ramas, como una rama específica para documentos|
+|2024-02-02| Se cambia un Work Item al cual no se pudo llegar a una idea clara de realización|
+|2024-02-03| Se añade el Work Item Create Communities ya que los tutores deciden no incluir la feature de fakenodo entre los 6 Work Items elegidos|
+
+<h3>ACTA 2024-03</h3>
+
+Tras el M2 decidimos preguntar al tutor por un problema que teníamos sobre las migraciones del proyecto, esto de paso se aprovechó para tener una reunion sobre lo que íbamos a hacer ahora
+
+Asistentes: Todos los miembros del equipo
+
+Tipo: Presencial
+
+Acuerdos:
+| Acuerdo | Descripción |
+| ------------- | ------------- |
+|2024-03-01 |Para arreglar las migraciones, una vez se suban todos los Work Items a la rama develop, se borrarán todas las migraciones y se rehará la base de datos|
+|2024-03-02|Los compañeros de equipo que hayan terminado los Work Items asignados se dedicaran a realizar workflows, mejorar la página de GitHub o a realizar tareas que ayuden a llegar a los requisitos mínimos descritos en la [Wiki de EGC](https://1984.lsi.us.es/wiki-egc/index.php/Guia-proyecto)|
