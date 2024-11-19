@@ -1,12 +1,12 @@
 <br>
 <div align=center>
-#Descripción del proyecto
+<h1>Descripcion del Proyecto</h1>
 </div>
 <br>
 <div align=center>
 <img src="https://github.com/user-attachments/assets/2780ac75-1f64-48db-b317-0b2e3006e1d5" alt="image" width="600"/>
 </div>
-## Índice
+<h2>Indice</h2>
 
 1. [Resumen Ejecutivo](#resumen-ejecutivo)
 2. [Indicadores del Proyecto](#indicadores-del-proyecto)
