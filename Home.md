@@ -1,7 +1,16 @@
-# RABO-DE-TORO-HUB-1
-* grupo 1
-* Curso escolar: 2024/2025
-* Asignatura: Evolución y gestión de la configuración
+<br>
+<div align=center>
+<h1>RABO-DE-TORO-HUB-1</h1>
+</div>
+<br>
+<div align=center>
+<img src="https://github.com/user-attachments/assets/2780ac75-1f64-48db-b317-0b2e3006e1d5" alt="image" width="600"/>
+
+Evolución y gestión de la configuración
+
+2024/25
+</div>
+
 ## Miembros del equipo
 
 | Miembro | Implicación |
@@ -15,4 +24,5 @@
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1) 
+* [Descripción del Proyecto](https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1/wiki/Descripci%C3%B3n-del-proyecto)
 
