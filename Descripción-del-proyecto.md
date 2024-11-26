@@ -26,7 +26,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | 17 | 5 | Create Communities | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets 
+[Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | YY | 17 | 5 | Create Communities | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
