@@ -43,16 +43,167 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+Funcionalidades
+
+RaboDeToro-Hub1 es un sistema enfocado en la gestión y exploración de conjuntos de datos, diseñado para satisfacer las necesidades de usuarios que buscan un acceso rápido, flexible y colaborativo a información estructurada. Sus principales funcionalidades incluyen:
+
+    Fakenodo: Conexión con una API para buscar datasets simulados.
+    Create Communities: Creación de comunidades para compartir y gestionar datasets.
+    Advanced Filtering: Filtros avanzados para buscar datasets por características y productos.
+    Download All Datasets: Descarga masiva de datasets en diferentes formatos.
+    Reset Your Password: Recuperación de contraseñas olvidadas mediante correo electrónico.
+    View User Profile: Visualización de perfiles y datasets de otros usuarios.
+    Improve Search: Optimización de búsqueda con filtros avanzados por tamaño y fecha.
+
+Arquitectura del Sistema
+
+El sistema utiliza una arquitectura Modelo-Vista-Controlador (MVC) implementada en Flask para garantizar modularidad, escalabilidad y facilidad de mantenimiento.
+
+    Modelo (Model): Utiliza SQLAlchemy para gestionar la base de datos y define las entidades del sistema (usuarios, datasets y comunidades).
+    Vista (View): Responsable de generar las interfaces de usuarios dinámicas y adaptativas a partir de los datos procesados por el controlador.
+    Controlador (Controller): Contiene la lógica del negocio y se encarga de procesar solicitudes y coordinar la interacción entre modelos y vistas.
+
+Relación con Subsistemas
+
+    API de Fakenodo: Proporciona datos simulados para la funcionalidad de búsqueda.
+    Render: Se utiliza para el despliegue en producción.
+    Codacy: Analiza la calidad del código y asegura el cumplimiento de estándares.
+    Vagrant: Garantiza un entorno de desarrollo homogéneo.
+    GitHub Actions: Automatiza pruebas e integración continua.
+
+Cambios Realizados
+
+    Desarrollo de la funcionalidad Fakenodo para búsquedas simuladas.
+    Implementación de Create Communities.
+    Inclusión de Advanced Filtering.
+    Creación del botón Download All Datasets.
+    Desarrollo de Reset Your Password.
+    Implementación de View User Profile.
+    Optimización de Improve Search.
+    Configuración de Codacy para análisis estático del código.
+    Despliegue en Render.
+    Integración con Vagrant para uniformidad en los entornos de desarrollo.
+    Automatización de workflows en GitHub Actions para CI/CD.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+Metodología
+
+El proyecto sigue una metodología ágil, con iteraciones definidas por milestones (M1, M2, M3). Cada funcionalidad se descompone en Work Items (WI) asignados a los miembros del equipo, y su progreso se gestiona mediante GitHub Projects, organizando las tareas en las columnas To Do, In Progress, Test, In Review, y Done.
+Políticas del Equipo
+
+    Política de Ramas:
+        main: Código en producción.
+        develop: Código en desarrollo.
+        feature/xxx: Funcionalidades específicas.
+    Commits:
+        Seguir el estándar Conventional Commits.
+        Ejemplo: feat: add advanced filtering functionality.
+
+Descripción.
+
+Refs #numero-issue
+
+    Pull Requests:
+        Revisión obligatoria por al menos un miembro del equipo.
+        Resolución de conflictos antes de fusionar.
+
+    Código
+        Funciones claras y comentadas.
+
+Flujo de Trabajo
+
+    Crear Work Items en GitHub con descripciones claras y asignaciones.
+    Implementar cambios en ramas feature y realizar commits atómicos.
+    Ejecutar pruebas unitarias, de integración, selenium y de carga.
+    Revisar pull requests y fusionar en develop. Posteriormente, se fusionará con main.
+    Automatizar despliegues en Render con workflows.
+
+Ejemplo de Proceso
+
+Funcionalidad: Ordenar datasets por fecha.
+
+    Crear un Work Item en GitHub: "WI-Download all datasets".
+    Rama: feature/download-all-datasets/numeroissue.
+    Actualizar modelo, controlador y vistas.
+    Pruebas selenium con Rosemary Selenium, pruebas unitarias, de integración y de carga con Locust.
+    Revisar y desplegar cambios a producción mediante workflows.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+Herramientas y Configuración
+
+    IDE: Visual Studio Code.
+    Base de Datos: PostgreSQL (producción), SQLite (desarrollo).
+    Pruebas: Locust (carga), pytest (unitarias e integración), Rosemary Selenium (funcionales).
+    Automatización: Workflows de GitHub Actions.
+    Contenedores: Docker y Docker Compose para pruebas de integración.
+    Vagrant: Para crear entornos homogéneos.
+
+Instalación Paso a Paso
+
+    Clonar el Repositorio:
+
+git clone https://github.com/EGCETSII/RaboDeToro-hub1.git
+cd RaboDeToro-hub1
+
+Configurar Vagrant:
+
+vagrant up
+vagrant ssh
+
+Crear Entorno Virtual:
+
+python3 -m venv RaboDeToroHub1venv
+source RaboDeToroHub1venv/bin/activate
+
+Instalar Dependencias:
+
+pip install -r requirements.txt
+
+Variables de Entorno: Copiar .env.local.example a .env:
+
+cp .env.local.example .env
+
+Ejecutar el Servidor:
+
+flask run --host=0.0.0.0 --reload --debug
+
+Ejecutar Pruebas (Ejemplo con notepad):
+
+    pytest app/modules/notepad/tests/test_unit.py
+pytest app/modules/notepad/tests/test_integration.py
+    locust -f app/modules/notepad/tests/locustfile.py
+rosemary selenium notepad
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Cambio Propuesto
+
+Añadir notificaciones para informar a los usuarios sobre nuevos datasets en sus comunidades.
+Pasos para Implementar el Cambio
+
+    Crear WI y Rama:
+
+git checkout -b feature/community-notifications
+
+Actualizar Modelo:
+
+    Añadir una tabla notifications con usuario, mensaje y timestamp.
+
+Modificar Controlador:
+
+    Lógica para crear y enviar notificaciones.
+
+Actualizar Vistas:
+
+    Añadir una sección para notificaciones.
+
+Escribir Pruebas:
+
+    Pruebas funcionales con Selenium, pruebas unitarias, pruebas de integración y pruebas de carga Locust.
+
+Integración y Despliegue:
+
+    Revisar pull request.
+    Fusionar y desplegar con Render. 
 
 ### Conclusiones y trabajo futuro
 Hemos llegado a diversas conclusiones relacionadas con temas como el trabajo en equipo, la gestión del código o tecnologías relacionadas con el despliegue y automatización.
