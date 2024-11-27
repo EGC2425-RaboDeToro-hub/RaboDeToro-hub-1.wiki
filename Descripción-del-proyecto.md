@@ -138,39 +138,25 @@ Herramientas y Configuración
 
 Instalación Paso a Paso
 
-    Clonar el Repositorio:
+    Clonar el Repositorio: git clone https://github.com/EGCETSII/RaboDeToro-hub1.git
+                           cd RaboDeToro-hub1
 
-git clone https://github.com/EGCETSII/RaboDeToro-hub1.git
-cd RaboDeToro-hub1
+Configurar Vagrant: vagrant up
+                    vagrant ssh
 
-Configurar Vagrant:
+Crear Entorno Virtual: python3 -m venv RaboDeToroHub1venv
+                       source RaboDeToroHub1venv/bin/activate
 
-vagrant up
-vagrant ssh
+Instalar Dependencias: pip install -r requirements.txt
 
-Crear Entorno Virtual:
+Variables de Entorno: Copiar .env.local.example a .env: cp .env.local.example .env
 
-python3 -m venv RaboDeToroHub1venv
-source RaboDeToroHub1venv/bin/activate
+Ejecutar el Servidor: flask run --host=0.0.0.0 --reload --debug
 
-Instalar Dependencias:
-
-pip install -r requirements.txt
-
-Variables de Entorno: Copiar .env.local.example a .env:
-
-cp .env.local.example .env
-
-Ejecutar el Servidor:
-
-flask run --host=0.0.0.0 --reload --debug
-
-Ejecutar Pruebas (Ejemplo con notepad):
-
-    pytest app/modules/notepad/tests/test_unit.py
-pytest app/modules/notepad/tests/test_integration.py
-    locust -f app/modules/notepad/tests/locustfile.py
-rosemary selenium notepad
+Ejecutar Pruebas (Ejemplo con notepad): pytest app/modules/notepad/tests/test_unit.py
+                                        pytest app/modules/notepad/tests/test_integration.py
+                                        locust -f app/modules/notepad/tests/locustfile.py
+                                        rosemary selenium notepad
 
 ### Ejercicio de propuesta de cambio
 Cambio Propuesto
@@ -178,30 +164,18 @@ Cambio Propuesto
 Añadir notificaciones para informar a los usuarios sobre nuevos datasets en sus comunidades.
 Pasos para Implementar el Cambio
 
-    Crear WI y Rama:
+    Crear WI y Rama: git checkout -b feature/community-notifications
 
-git checkout -b feature/community-notifications
+Actualizar Modelo: Añadir una tabla notifications con usuario, mensaje y timestamp.
 
-Actualizar Modelo:
+Modificar Controlador: Lógica para crear y enviar notificaciones.
 
-    Añadir una tabla notifications con usuario, mensaje y timestamp.
+Actualizar Vistas: Añadir una sección para notificaciones.
 
-Modificar Controlador:
+Escribir Pruebas: Pruebas funcionales con Selenium, pruebas unitarias, pruebas de integración y pruebas de carga Locust.
 
-    Lógica para crear y enviar notificaciones.
-
-Actualizar Vistas:
-
-    Añadir una sección para notificaciones.
-
-Escribir Pruebas:
-
-    Pruebas funcionales con Selenium, pruebas unitarias, pruebas de integración y pruebas de carga Locust.
-
-Integración y Despliegue:
-
-    Revisar pull request.
-    Fusionar y desplegar con Render. 
+Integración y Despliegue: Revisar pull request.
+                          Fusionar y desplegar con Render. 
 
 ### Conclusiones y trabajo futuro
 Hemos llegado a diversas conclusiones relacionadas con temas como el trabajo en equipo, la gestión del código o tecnologías relacionadas con el despliegue y automatización.
