@@ -98,10 +98,8 @@ Políticas del Equipo
     Commits:
         Seguir el estándar Conventional Commits.
         Ejemplo: feat: add advanced filtering functionality.
-
-Descripción.
-
-Refs #numero-issue
+                 Descripción.
+                 Refs #numero-issue
 
     Pull Requests:
         Revisión obligatoria por al menos un miembro del equipo.
