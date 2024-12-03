@@ -20,11 +20,11 @@ Evolución y Gestión de la Configuración<br>
 
 |Estadísticas|
 |-|
-|Total de reuniones: 3|
+|Total de reuniones: 4|
 |Total de reuniones presenciales: 2|
-|Total de reuniones virtuales: 1|
+|Total de reuniones virtuales: 4|
 |Total de tiempo empleado en reuniones presenciales: 1h 32min|
-|Total de tiempo empleado en reuniones virtuales: 0h 46min|
+|Total de tiempo empleado en reuniones virtuales: 1h 22min|
 
 
 <h1>ACTAS</h1>
@@ -43,7 +43,7 @@ Acuerdos:
 |2024-01-02| Se concretan que Work Items se van a realizar y se le asigna a cada alumno un Work Item. |
 
 
-<h3>ACTA 2024-02</h3>
+<h2>ACTA 2024-02</h2>
 
 Para llevar los documentos y tener en común las ideas para el M2 nos reunimos a través de discord, además de saber si alguno necesita ayuda con sus tareas o Work Items.
 
@@ -58,7 +58,7 @@ Acuerdos:
 |2024-02-02| Se cambia un Work Item al cual no se pudo llegar a una idea clara de realización|
 |2024-02-03| Se añade el Work Item Create Communities ya que los tutores deciden no incluir la feature de fakenodo entre los 6 Work Items elegidos|
 
-<h3>ACTA 2024-03</h3>
+<h2>ACTA 2024-03</h2>
 
 Tras el M2 decidimos preguntar al tutor por un problema que teníamos sobre las migraciones del proyecto, esto de paso se aprovechó para tener una reunion sobre lo que íbamos a hacer ahora
 
@@ -71,3 +71,13 @@ Acuerdos:
 | ------------- | ------------- |
 |2024-03-01 |Para arreglar las migraciones, una vez se suban todos los Work Items a la rama develop, se borrarán todas las migraciones y se rehará la base de datos|
 |2024-03-02|Los compañeros de equipo que hayan terminado los Work Items asignados se dedicaran a realizar workflows, mejorar la página de GitHub o a realizar tareas que ayuden a llegar a los requisitos mínimos descritos en la [Wiki de EGC](https://1984.lsi.us.es/wiki-egc/index.php/Guia-proyecto)|
+
+<h2>ACTA 2024-04<h2>
+
+Asistentes:Todos los miembros del equipo
+Tipo: Online
+Acuerdos:
+| Acuerdo | Descripción |
+| ------------- | ------------- |
+|2024-04-01 |Para poder realizar las clases de seguimiento se ha tomado la decision de subir la rama develop a la rama main antes de tiempo de manera excepcional|
+|2024-04-02|Se ha tomado la decision de crear una rama en la que se realizaran tests de los modulos no relacionados con las funcionalidades realizadas para mejorar la cobertura general, ademas de arreglar los estilos de los archivos|
