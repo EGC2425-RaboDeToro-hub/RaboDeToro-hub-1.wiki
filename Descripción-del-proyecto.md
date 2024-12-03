@@ -24,7 +24,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item | Descripción breve |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | YY | 17 | 5 | Create Communities | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets 
 [Sánchez Gómez, Paula](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | Filtering Advanced | 
@@ -32,7 +32,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Mesa Pérez, Virginia](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | Improve Search |
 [Suárez Linares, Paula María](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | View User Profile | 
 [Morgado Prudencio, José María](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | Remember My Password |
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
