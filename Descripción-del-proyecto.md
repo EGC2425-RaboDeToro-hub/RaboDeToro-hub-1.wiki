@@ -27,11 +27,11 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | YY | 17 | 5 | Create Communities | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Sánchez Gómez, Paula](https://github.com/paulasanchezg) | HH | XX | YY | ZZ | II | Filtering Advancing 
+[Reyes Apresa, Mario](https://github.com/marioreyesapresa) | HH | XX | YY | ZZ | II | Download All Datasets 
+[Mesa Pérez, Virginia](https://github.com/virmesper) | HH | XX | YY | ZZ | II | Improve Search
+[Suárez Linares, Paula María](https://github.com/pausualin) | HH | XX | YY | ZZ | II | View User Profile 
+[Morgado Prudencio, José María](https://github.com/josemorgado) | HH | XX | YY | ZZ | II | Remember My Password 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
