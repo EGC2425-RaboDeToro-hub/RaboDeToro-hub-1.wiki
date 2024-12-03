@@ -27,11 +27,11 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | YY | 17 | 5 | Create Communities | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Sánchez Gómez, Paula](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | Filtering Advanced | Filtrar por número de características y número de productos de los datasets
+[Reyes Apresa, Mario](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | Download all datasets | Descarga todos los datasets
+[Mesa Pérez, Virginia](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | Improve Search | Mejora la búsqueda pudiendo filtrar por fecha o tamaño de los datasets
+[Suárez Linares, Paula María](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | View User Profile | Visualizar los datasets subidos por un usuario 
+[Morgado Prudencio, José María](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | Remember My Password | Recuperar y cambiar su contraseña en caso de que la hayan olvidado a través de un correo electrónico 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
