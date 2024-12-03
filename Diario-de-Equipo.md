@@ -73,9 +73,12 @@ Acuerdos:
 |2024-03-02|Los compañeros de equipo que hayan terminado los Work Items asignados se dedicaran a realizar workflows, mejorar la página de GitHub o a realizar tareas que ayuden a llegar a los requisitos mínimos descritos en la [Wiki de EGC](https://1984.lsi.us.es/wiki-egc/index.php/Guia-proyecto)|
 
 <h2>ACTA 2024-04<h2>
+Nos hemos reunido para poder organizar las reuniones de seguimiento y hemos llegado a los siguientes acuerdo.
 
-Asistentes:Todos los miembros del equipo
-Tipo: Online
+Asistentes: Todos los miembros del equipo
+
+Tipo: Virtual
+
 Acuerdos:
 | Acuerdo | Descripción |
 | ------------- | ------------- |
