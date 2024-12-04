@@ -23,6 +23,6 @@ Evolución y gestión de la configuración
 | [Suarez Linares, Paula María](https://github.com/pausualin) | 7 |
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1) 
+* [Repositorio de código](https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1) 
 * [Descripción del Proyecto](https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1/wiki/Descripci%C3%B3n-del-proyecto)
 
