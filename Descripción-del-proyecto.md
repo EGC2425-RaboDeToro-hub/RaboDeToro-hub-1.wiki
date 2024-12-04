@@ -45,45 +45,59 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Funcionalidades
 
-RaboDeToro-Hub1 es un sistema enfocado en la gestión y exploración de conjuntos de datos, diseñado para satisfacer las necesidades de usuarios que buscan un acceso rápido, flexible y colaborativo a información estructurada. Sus principales funcionalidades incluyen:
+RaboDeToro-Hub1 es un sistema avanzado diseñado para la gestión y exploración de conjuntos de datos, enfocado en satisfacer las necesidades tanto de usuarios individuales como de comunidades colaborativas. Este sistema combina una interfaz intuitiva con un conjunto de herramientas potentes que permiten un acceso rápido, flexible y personalizado a información estructurada. Las principales funcionalidades del sistema incluyen:
 
-    Fakenodo: Conexión con una API para buscar datasets simulados.
-    Create Communities: Creación de comunidades para compartir y gestionar datasets.
-    Advanced Filtering: Filtros avanzados para buscar datasets por características y productos.
-    Download All Datasets: Descarga masiva de datasets en diferentes formatos.
-    Reset Your Password: Recuperación de contraseñas olvidadas mediante correo electrónico.
-    View User Profile: Visualización de perfiles y datasets de otros usuarios.
-    Improve Search: Optimización de búsqueda con filtros avanzados por tamaño y fecha.
+    Fakenodo: Conexión con una API externa que proporciona datasets simulados para pruebas y exploración. Esta funcionalidad es especialmente útil para usuarios que desean experimentar con datos sin comprometer la seguridad o privacidad de conjuntos reales. Los datasets simulados se generan dinámicamente, garantizando diversidad y relevancia.
+    Create Communities: Una herramienta para la creación de comunidades virtuales donde los usuarios pueden colaborar en la gestión, edición y análisis de datasets. Estas comunidades fomentan la interacción entre usuarios con intereses comunes, permitiendo compartir conocimientos y recursos.
+    Advanced Filtering: Filtros avanzados diseñados para facilitar la búsqueda de datasets específicos según características clave, como el número de atributos o productos que contienen. Los usuarios pueden definir rangos y criterios personalizados, optimizando el proceso de búsqueda.
+    Download All Datasets: Funcionalidad que permite la descarga masiva de múltiples datasets en formatos compatibles como CSV, JSON o ZIP. Esto simplifica la recolección de datos para análisis offline y proyectos de gran escala.
+    Reset Your Password: Sistema de recuperación de contraseñas mediante un enlace enviado por correo electrónico, garantizando que los usuarios puedan acceder a sus cuentas de manera segura en caso de pérdida de credenciales.
+    View User Profile: Permite a los usuarios visualizar los perfiles y los datasets de otros usuarios, fomentando la transparencia y el intercambio de conocimiento. Esta funcionalidad incluye detalles como nombre, afiliación y contribuciones a proyectos.
+    Improve Search: Optimización continua de las búsquedas mediante filtros adicionales, como tamaño del dataset, fecha de creación y popularidad. Esto asegura resultados más relevantes y personalizados para cada usuario.
 
 Arquitectura del Sistema
 
-El sistema utiliza una arquitectura Modelo-Vista-Controlador (MVC) implementada en Flask para garantizar modularidad, escalabilidad y facilidad de mantenimiento.
+El sistema RaboDeToro-Hub1 está construido utilizando una arquitectura Modelo-Vista-Controlador (MVC), que separa claramente las responsabilidades entre diferentes componentes. Esto no solo garantiza modularidad y escalabilidad, sino que también facilita el mantenimiento y la evolución del sistema.
 
-    Modelo (Model): Utiliza SQLAlchemy para gestionar la base de datos y define las entidades del sistema (usuarios, datasets y comunidades).
-    Vista (View): Responsable de generar las interfaces de usuarios dinámicas y adaptativas a partir de los datos procesados por el controlador.
-    Controlador (Controller): Contiene la lógica del negocio y se encarga de procesar solicitudes y coordinar la interacción entre modelos y vistas.
+    Modelo (Model): La capa de modelo utiliza SQLAlchemy, una biblioteca ORM (Object-Relational Mapping) que simplifica la interacción con la base de datos. Los modelos definen las entidades principales del sistema, como usuarios, datasets, comunidades y sus respectivas relaciones. Por ejemplo, un dataset puede estar asociado con múltiples autores y pertenecer a varias comunidades.
+    Vista (View): La capa de vista se encarga de generar interfaces dinámicas y adaptativas basadas en los datos procesados por el controlador. Estas interfaces están diseñadas para ofrecer una experiencia de usuario atractiva y funcional, compatible con diferentes dispositivos y tamaños de pantalla.
+    Controlador (Controller): La capa de controlador contiene la lógica de negocio y actúa como intermediaria entre el modelo y la vista. Se encarga de procesar las solicitudes del usuario, aplicar las reglas de negocio y devolver los datos formateados para su presentación.
+
 
 Relación con Subsistemas
 
-    API de Fakenodo: Proporciona datos simulados para la funcionalidad de búsqueda.
-    Render: Se utiliza para el despliegue en producción.
-    Codacy: Analiza la calidad del código y asegura el cumplimiento de estándares.
-    Vagrant: Garantiza un entorno de desarrollo homogéneo.
-    GitHub Actions: Automatiza pruebas e integración continua.
+RaboDeToro-Hub1 no funciona de manera aislada, sino que interactúa con varios subsistemas externos e internos que complementan sus funcionalidades. Estos subsistemas incluyen:
+
+    API de Fakenodo:  Proporciona datos simulados para facilitar pruebas y experimentación. Los datasets generados permiten a los usuarios practicar análisis y pruebas sin depender de datos reales, asegurando flexibilidad.
+    Render:Una plataforma de despliegue en la nube que aloja la aplicación en producción, garantizando alta disponibilidad y escalabilidad.
+    Codacy: Herramienta de análisis de código que asegura el cumplimiento de estándares de calidad, detectando posibles errores y proponUn sistema que permite a los desarrolladores trabajar en un entorno de desarrollo uniforme, minimizando problemas de compatibilidad entre diferentes máquinas.
+    Vagrant: Un sistema que permite a los desarrolladores trabajar en un entorno de desarrollo uniforme, minimizando problemas de compatibilidad entre diferentes máquinas.
+    GitHub Actions: Automatiza pruebas, integración continua (CI) y despliegue continuo (CD), permitiendo que el equipo de desarrollo mantenga un ciclo de desarrollo ágil y confiable.
 
 Cambios Realizados
+A lo largo de su desarrollo, RaboDeToro-Hub1 ha incorporado varias mejoras y funcionalidades nuevas que refuerzan su valor para los usuarios. Algunos de los cambios más significativos incluyen:
 
-    Desarrollo de la funcionalidad Fakenodo para búsquedas simuladas.
-    Implementación de Create Communities.
-    Inclusión de Advanced Filtering.
-    Creación del botón Download All Datasets.
-    Desarrollo de Reset Your Password.
-    Implementación de View User Profile.
-    Optimización de Improve Search.
-    Configuración de Codacy para análisis estático del código.
-    Despliegue en Render.
-    Integración con Vagrant para uniformidad en los entornos de desarrollo.
-    Automatización de workflows en GitHub Actions para CI/CD.
+    Desarrollo de Fakenodo: Integración de una API para proporcionar datasets simulados. Esto incluyó el diseño de endpoints y pruebas para garantizar la fiabilidad de los datos generados.
+
+     Implementación de Create Communities: Una funcionalidad clave para fomentar la colaboración entre usuarios, permitiendo compartir datasets y conocimientos de manera eficiente.
+
+      Inclusión de Advanced Filtering: Mejora significativa en las opciones de búsqueda, permitiendo a los usuarios encontrar datasets específicos con mayor rapidez y precisión.
+
+      Creación del botón Download All Datasets: Simplificación del proceso de recolección de datos al permitir descargas masivas en un solo paso.
+
+      Desarrollo de Reset Your Password: Sistema robusto y seguro para recuperación de contraseñas, que utiliza correos electrónicos autenticados para proteger las cuentas de los usuarios.
+
+      Implementación de View User Profile: Una nueva funcionalidad que enriquece la experiencia social, permitiendo a los usuarios conocer las contribuciones y trabajos de otros miembros de la plataforma.
+
+      Optimización de Improve Search: Incorporación de filtros avanzados y mejoras en la lógica de búsqueda para ofrecer resultados más relevantes.
+
+      Configuración de Codacy: Asegura que el código cumple con los más altos estándares de calidad, detectando vulnerabilidades y errores potenciales.
+
+Despliegue en Render: Migración del sistema a una plataforma de producción confiable, asegurando rendimiento y estabilidad.
+
+      Integración con Vagrant: Garantiza que todos los desarrolladores trabajen en un entorno de desarrollo homogéneo, reduciendo errores y conflictos.
+
+      Automatización con GitHub Actions: Configuración de workflows para automatizar pruebas, despliegues y otras tareas críticas del ciclo de desarrollo.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Metodología
