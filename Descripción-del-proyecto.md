@@ -20,7 +20,7 @@
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
-### Indicadores del proyecto
+## Indicadores del proyecto
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
@@ -42,72 +42,72 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 
-# Funcionalidades
+### Funcionalidades
 
 **RaboDeToro-Hub1** es un sistema innovador diseñado para la gestión y exploración de conjuntos de datos, concebido para cubrir las necesidades de diversos tipos de usuarios, desde investigadores hasta analistas de datos. El sistema ofrece un acceso rápido, flexible y altamente colaborativo a información estructurada, permitiendo que tanto principiantes como expertos en manejo de datos trabajen de manera más eficiente. Las funcionalidades principales incluyen:
 
-### Fakenodo: Conexión con una API para buscar datasets simulados
+- **Fakenodo: Conexión con una API para buscar datasets simulados:**
 Esta característica permite a los usuarios realizar búsquedas rápidas en una base de datos generada artificialmente. Es útil para fines de prueba y demostración, además de ofrecer a los usuarios un entorno seguro para experimentar sin comprometer datos reales. La integración con la API de Fakenodo garantiza que los resultados de búsqueda sean consistentes y representativos, permitiendo pruebas con volúmenes de datos que simulan escenarios reales.
 
-### Create Communities: Creación de comunidades para compartir y gestionar datasets
+- **Create Communities: Creación de comunidades para compartir y gestionar datasets:**
 La capacidad de crear comunidades fomenta la colaboración entre usuarios. Estas comunidades pueden estar enfocadas en temas específicos como análisis financiero, investigación científica o modelado de datos. Dentro de estas comunidades, los usuarios pueden compartir, gestionar y comentar sobre datasets relevantes, lo que genera un entorno de aprendizaje colectivo. Las herramientas adicionales, como foros y chats, enriquecen la experiencia comunitaria.
 
-### Advanced Filtering: Filtros avanzados para buscar datasets por características y productos
+- **Advanced Filtering: Filtros avanzados para buscar datasets por características y productos:**
 Los usuarios pueden buscar datasets utilizando filtros como el número de características (*features*) y el número de productos (*entries*). Esto no solo optimiza el tiempo de búsqueda, sino que también asegura que los usuarios encuentren datasets relevantes a sus proyectos. Por ejemplo, un investigador en biología puede filtrar datasets con un rango de características específicas para identificar tendencias en datos genómicos.
 
-### Download All Datasets: Descarga masiva de datasets en diferentes formatos
+- **Download All Datasets: Descarga masiva de datasets en diferentes formatos:**
 Esta funcionalidad permite a los usuarios descargar todos los datasets disponibles con un solo clic. Los formatos admitidos incluyen CSV, JSON y XML, lo que garantiza que los datos sean compatibles con diferentes herramientas y plataformas. Además, el sistema prioriza la eficiencia al comprimir los datasets en un archivo ZIP para facilitar la transferencia de grandes volúmenes de información.
 
-### Reset Your Password: Recuperación de contraseñas olvidadas mediante correo electrónico
+- **Reset Your Password: Recuperación de contraseñas olvidadas mediante correo electrónico:**
 La seguridad y accesibilidad son prioridades en **RaboDeToro-Hub1**. Los usuarios pueden restablecer sus contraseñas olvidadas a través de un proceso simple pero seguro, que incluye un enlace de recuperación enviado a su correo electrónico. Este proceso garantiza la integridad de las cuentas mientras ofrece comodidad al usuario.
 
-### View User Profile: Visualización de perfiles y datasets de otros usuarios
+- **View User Profile: Visualización de perfiles y datasets de otros usuarios:**
 La interacción entre usuarios es clave en este sistema. Cada perfil incluye información básica como nombre, afiliación y *ORCID* (si corresponde), además de una lista de datasets asociados. Los usuarios pueden explorar los perfiles para obtener inspiración o colaborar con otros en proyectos similares.
 
-### Improve Search: Optimización de búsqueda con filtros avanzados por tamaño y fecha
+- **Improve Search: Optimización de búsqueda con filtros avanzados por tamaño y fecha:**
 Además de los filtros por características y productos, esta funcionalidad permite a los usuarios refinar las búsquedas por tamaño de archivo, tipo de contenido y fecha de creación. Esto es especialmente útil para encontrar datasets más recientes o relevantes en un área específica.
 
 ---
 
-# Arquitectura del Sistema
+### Arquitectura del Sistema
 
 El sistema **RaboDeToro-Hub1** está construido utilizando una arquitectura **Modelo-Vista-Controlador (MVC)**, que separa claramente las responsabilidades entre diferentes componentes. Esto no solo garantiza modularidad y escalabilidad, sino que también facilita el mantenimiento y la evolución del sistema.
 
-### Modelo (Model)
+- **Modelo (Model):**
 La capa de modelo utiliza **SQLAlchemy**, una biblioteca ORM (*Object-Relational Mapping*) que simplifica la interacción con la base de datos. Los modelos definen las entidades principales del sistema, como usuarios, datasets, comunidades y sus respectivas relaciones. Por ejemplo, un dataset puede estar asociado con múltiples autores y pertenecer a varias comunidades.
 
-### Vista (View)
+- **Vista (View):**
 La capa de vistas está diseñada para ofrecer interfaces dinámicas y adaptativas. Gracias a tecnologías como **Jinja2** y **Bootstrap**, las vistas son altamente personalizables, lo que permite una experiencia de usuario intuitiva y agradable tanto en dispositivos móviles como de escritorio.
 
-### Controlador (Controller)
+- **Controlador (Controller):** 
 Los controladores contienen la lógica del negocio y actúan como intermediarios entre las vistas y los modelos. Se encargan de procesar solicitudes HTTP, realizar validaciones y coordinar la interacción entre los modelos y las vistas. Por ejemplo, el controlador de "Download All Datasets" gestiona la solicitud de descarga, comprime los archivos y devuelve la respuesta adecuada al usuario.
 
 ---
 
-# Relación con Subsistemas
+### Relación con Subsistemas
 
 **RaboDeToro-Hub1** no funciona de manera aislada, sino que interactúa con varios subsistemas externos e internos que complementan sus funcionalidades. Estos subsistemas incluyen:
 
-### API de Fakenodo
+- **API de Fakenodo:**
 Proporciona datos simulados para facilitar pruebas y experimentación. Los datasets generados permiten a los usuarios practicar análisis y pruebas sin depender de datos reales, asegurando flexibilidad.
 
-### Render
+- **Render:**
 Render es la plataforma utilizada para el despliegue del sistema en un entorno de producción. Su capacidad para manejar cargas de trabajo escalables garantiza que **RaboDeToro-Hub1** sea confiable incluso durante picos de uso.
 
-### Codacy
+- **Codacy:**
 Esta herramienta realiza análisis estáticos del código para garantizar que cumple con los estándares de calidad. Ayuda a identificar posibles errores y mejorar la legibilidad y mantenibilidad del código.
 
-### Vagrant
+- **Vagrant:**
 Utilizado para mantener un entorno de desarrollo homogéneo entre todos los desarrolladores. Esto reduce problemas de compatibilidad y asegura que las nuevas funcionalidades se desarrollen en condiciones óptimas.
 
-### GitHub Actions
+- **GitHub Actions:**
 Automatiza pruebas, despliegues e integración continua (**CI/CD**). Los *workflows* configurados en **GitHub Actions** permiten que cada cambio en el código pase por un proceso de validación exhaustivo antes de ser integrado en la rama principal.
 
 ---
 
-# Cambios Realizados
+### Cambios Realizados
 
 A lo largo de su desarrollo, **RaboDeToro-Hub1** ha incorporado varias mejoras y funcionalidades nuevas que refuerzan su valor para los usuarios. Algunos de los cambios más significativos incluyen:
 
@@ -123,16 +123,26 @@ A lo largo de su desarrollo, **RaboDeToro-Hub1** ha incorporado varias mejoras y
 - **Integración con Vagrant**: Garantiza que todos los desarrolladores trabajen en un entorno de desarrollo homogéneo, reduciendo errores y conflictos.
 - **Automatización con GitHub Actions**: Configuración de *workflows* para automatizar pruebas, despliegues y otras tareas críticas del ciclo de desarrollo.
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Metodología
+## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Metodología
 
-El proyecto sigue una metodología ágil, con iteraciones definidas por milestones (M1, M2, M3). Cada funcionalidad se descompone en Work Items (WI) asignados a los miembros del equipo, y su progreso se gestiona mediante GitHub Projects, organizando las tareas en las columnas To Do, In Progress, Test, In Review, y Done.
-Políticas del Equipo
+El desarrollo del proyecto sigue una metodología ágil que promueve la flexibilidad, la colaboración constante y la entrega iterativa de funcionalidades. Este enfoque asegura que los objetivos se logren en plazos definidos, manteniendo la calidad y alineación con los requerimientos de los usuarios. Las iteraciones del proyecto están estructuradas en milestones (M1, M2, M3), cada uno con objetivos específicos y funcionales. Cada funcionalidad se descompone en elementos manejables llamados Work Items (WI), que se asignan a los miembros del equipo para facilitar su seguimiento.
+
+GitHub Projects actúa como la herramienta central para gestionar estas tareas, organizando los Work Items en columnas como To Do, In Progress, Test, In Review, y Done. Esta visualización del flujo de trabajo no solo ayuda a priorizar tareas, sino que también permite a los integrantes del equipo identificar bloqueos rápidamente y mantener una comunicación abierta sobre el progreso.
+
+El uso de una metodología ágil asegura que el equipo pueda adaptarse a los cambios en los requisitos y que las funcionalidades se entreguen de manera incremental, permitiendo la retroalimentación continua de los usuarios. Esta flexibilidad es clave para garantizar que el proyecto permanezca relevante y alineado con las expectativas de los stakeholders.
+
+
+### Políticas del Equipo
+Las políticas internas son esenciales para mantener la cohesión del equipo y garantizar la calidad del código. Estas políticas se aplican al manejo de ramas, commits, pull requests y el estilo de programación, creando un estándar que asegura la claridad y la eficiencia en el trabajo colaborativo.
 
     Política de Ramas:
-        main: Código en producción.
-        develop: Código en desarrollo.
-        feature/xxx: Funcionalidades específicas.
+    El control de versiones es una parte fundamental del desarrollo, y para ello se utilizan ramas específicas con roles claramente definidos:
+        main: Contiene el código listo para producción, estable y funcional.
+        develop: Incluye el código en desarrollo, donde se integran los cambios de las ramas feature.
+        feature/xxx: Cada funcionalidad o cambio importante se desarrolla en su propia rama, nombrada de manera descriptiva.
+
+   Este sistema asegura que los desarrolladores trabajen de manera aislada en funcionalidades específicas, reduciendo el riesgo de conflictos al integrar el código y garantizando un proceso de revisión más ordenado.
     Commits:
         Seguir el estándar Conventional Commits.
         Ejemplo: feat: add advanced filtering functionality.
