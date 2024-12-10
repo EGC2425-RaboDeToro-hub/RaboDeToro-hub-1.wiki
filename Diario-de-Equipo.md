@@ -85,3 +85,18 @@ Acuerdos:
 | ------------- | ------------- |
 |2024-04-01 |Para poder realizar las clases de seguimiento se ha tomado la decision de subir la rama develop a la rama main antes de tiempo de manera excepcional|
 |2024-04-02|Se ha tomado la decision de crear una rama en la que se realizaran tests de los modulos no relacionados con las funcionalidades realizadas para mejorar la cobertura general, ademas de arreglar los estilos de los archivos|
+
+<h2>ACTA 2024-05<h2>
+
+Nos hemos reunido para poder organizar las reuniones de seguimiento y hemos llegado a los siguientes acuerdo.
+
+Asistentes: Todos los miembros del equipo
+
+Tipo: Presencial
+
+Acuerdos:
+| Acuerdo | Descripción |
+| ------------- | ------------- |
+|2024-05-01 |Juan Antonio ha decidido realizar un script de construccion para poder montar el proyecto justo despues de clonarlo|
+|2024-05-02|Llegando a la recta final del proyecto se ha tomado la decision que los integrantes que hayan terminado todo el ccodigo por hacer se dediquen a recopilar informacion sobre otros proyectos o sobre documentacion en la wiki que nos permita agregar algo al proyecto|
+|2024-05-2| Se ha decidido publicar una pull request en el  repositorio oficial de uvlhub la cual mejora la gestion de los logs de la aplicacion, eliminandolos cada vez que se inicia la aplicacion e introduciendolos en una carpeta oculta en gitignore|
