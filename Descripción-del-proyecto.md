@@ -27,7 +27,7 @@ G1: Evolución y Gestión de la Configuración<br>
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Mesa Pérez, Virginia](https://github.com/virmesper) | HH | XX | YY | ZZ | II | Improve Search
-[Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | YY | 17 | 5 | Create Communities | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets 
+[Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | YY | 17 | 5 | Create Communities y fakenodo | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets, crear fakenodo para evitar sobresaturar la api de zenodo 
 [Morgado Prudencio, José María](https://github.com/josemorgado) | HH | XX | YY | ZZ | II | Remember My Password 
 [Reyes Apresa, Mario](https://github.com/marioreyesapresa) | HH | XX | YY | ZZ | II | Download All Datasets 
 [Sánchez Gómez, Paula](https://github.com/paulasanchezg) | HH | XX | YY | 13 | 4 | Filtering Advancing 
