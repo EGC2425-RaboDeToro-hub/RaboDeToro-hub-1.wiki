@@ -20,10 +20,10 @@ G1: Evolución y Gestión de la Configuración<br>
 
 |Estadísticas|
 |-|
-|Total de reuniones: 4|
-|Total de reuniones presenciales: 2|
+|Total de reuniones: 5|
+|Total de reuniones presenciales: 3|
 |Total de reuniones virtuales: 4|
-|Total de tiempo empleado en reuniones presenciales: 1h 32min|
+|Total de tiempo empleado en reuniones presenciales: 2h 04min|
 |Total de tiempo empleado en reuniones virtuales: 1h 22min|
 
 
