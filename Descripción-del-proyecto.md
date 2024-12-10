@@ -9,8 +9,8 @@
 
 <h2>Indice</h2>
 
-1. [Resumen Ejecutivo](#resumen-ejecutivo)
-2. [Indicadores del Proyecto](#indicadores-del-proyecto)
+1. [Indicadores del Proyecto](#indicadores-del-proyecto)
+2. [Resumen Ejecutivo](#resumen-ejecutivo)
 3. [Descripción del Sistema](#descripción-del-sistema)
 4. [Visión Global del Proceso de Desarrollo](#visión-global-del-proceso-de-desarrollo)
 5. [Entorno de Desarrollo](#entorno-de-desarrollo)
@@ -24,12 +24,12 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | YY | 17 | 5 | Create Communities | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets 
-[Sánchez Gómez, Paula](https://github.com/paulasanchezg) | HH | XX | YY | 13 | 4 | Filtering Advancing 
-[Reyes Apresa, Mario](https://github.com/marioreyesapresa) | HH | XX | YY | ZZ | II | Download All Datasets 
 [Mesa Pérez, Virginia](https://github.com/virmesper) | HH | XX | YY | ZZ | II | Improve Search
-[Suárez Linares, Paula María](https://github.com/pausualin) | HH | XX | YY | ZZ | II | View User Profile 
+[Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | HH | XX | YY | 17 | 5 | Create Communities | Crear comunidades de usuarios para que sera mas sencillo el acceso a los datasets 
 [Morgado Prudencio, José María](https://github.com/josemorgado) | HH | XX | YY | ZZ | II | Remember My Password 
+[Reyes Apresa, Mario](https://github.com/marioreyesapresa) | HH | XX | YY | ZZ | II | Download All Datasets 
+[Sánchez Gómez, Paula](https://github.com/paulasanchezg) | HH | XX | YY | 13 | 4 | Filtering Advancing 
+[Suárez Linares, Paula María](https://github.com/pausualin) | HH | XX | YY | ZZ | II | View User Profile 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -185,27 +185,72 @@ Herramientas y Configuración
     Contenedores: Docker y Docker Compose para pruebas de integración.
     Vagrant: Para crear entornos homogéneos.
 
-Instalación Paso a Paso
+1. Instalación Manual
 
-    Clonar el Repositorio: git clone https://github.com/EGCETSII/RaboDeToro-hub1.git
-                           cd RaboDeToro-hub1
+Siga los siguientes pasos para realizar una instalación manual del proyecto:
 
-Configurar Vagrant: vagrant up
-                    vagrant ssh
+    Clonar el repositorio:
 
-Crear Entorno Virtual: python3 -m venv RaboDeToroHub1venv
-                       source RaboDeToroHub1venv/bin/activate
+`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`
 
-Instalar Dependencias: pip install -r requirements.txt
+Acceder al directorio del repositorio:
 
-Variables de Entorno: Copiar .env.local.example a .env: cp .env.local.example .env
+    `cd RaboDeToro-hub-1`
 
-Ejecutar el Servidor: flask run --host=0.0.0.0 --reload --debug
+    Seguir las instrucciones de instalación manual detalladas en la documentación oficial de [uvlhub](https://docs.uvlhub.io/installation/manual_installation).
 
-Ejecutar Pruebas (Ejemplo con notepad): pytest app/modules/notepad/tests/test_unit.py
-                                        pytest app/modules/notepad/tests/test_integration.py
-                                        locust -f app/modules/notepad/tests/locustfile.py
-                                        rosemary selenium notepad
+2. Instalación Mediante Script
+
+Este método automatiza el proceso de instalación con un script incluido en el repositorio.
+
+    Clonar el repositorio y acceder a él:
+
+`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`
+`cd RaboDeToro-hub-1`
+
+Ejecutar el script de configuración:
+
+    `./setup.sh`
+
+    Nota: Si recibe un error de permisos, otorgue permisos de ejecución al script antes de ejecutarlo:
+
+`sudo chmod +x setup.sh`
+
+3. Instalación Mediante Vagrant
+
+Para usar este método, debe tener Vagrant previamente instalado en su sistema. Si no lo tiene, consulte la guía en el enlace anterior.
+
+    Clonar el repositorio y acceder a él:
+
+`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`
+`cd RaboDeToro-hub-1`
+
+Iniciar Vagrant:
+
+    `vagrant up`
+
+    Este comando configurará automáticamente el entorno necesario para el proyecto.
+
+Ejecución de Pruebas
+
+A continuación, se describen las opciones disponibles para ejectutar los distintos tipos de pruebas:
+
+    Pruebas Unitarias:
+
+`rosemary test`
+
+Pruebas de Cobertura:
+
+`rosemary coverage`
+
+Pruebas de Selenium:
+
+`rosemary selenium`
+
+Pruebas de Carga:
+
+`rosemary locust`
+
 
 ### Ejercicio de propuesta de cambio
 Cambio Propuesto
