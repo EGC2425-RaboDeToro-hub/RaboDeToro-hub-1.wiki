@@ -17,8 +17,6 @@
 6. [Ejercicio de Propuesta de Cambio](#ejercicio-de-propuesta-de-cambio)
 7. [Conclusiones y Trabajo Futuro](#conclusiones-y-trabajo-futuro)
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
 ## Indicadores del proyecto
 
@@ -41,6 +39,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
+
+## Resumen ejecutivo (800 palabras aproximadamente)
+Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
 ## Descripción del sistema
 
