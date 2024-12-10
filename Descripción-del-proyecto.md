@@ -4,7 +4,7 @@
 </div>
 <br>
 <div align=center>
-<img src="https://github.com/user-attachments/assets/2780ac75-1f64-48db-b317-0b2e3006e1d5" alt="image" width="600"/>
+<img src="https://github.com/user-attachments/assets/2780ac75-1f64-48db-b317-0b2e3006e1d5" alt="image" width="600"/><br>
 G1: Evolución y Gestión de la Configuración<br>
 2024/2025<br><br><br>
 </div>
