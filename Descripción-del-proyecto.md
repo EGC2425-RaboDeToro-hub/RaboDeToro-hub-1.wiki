@@ -185,51 +185,62 @@ Herramientas y Configuración
     Contenedores: Docker y Docker Compose para pruebas de integración.
     Vagrant: Para crear entornos homogéneos.
 
-1. Instalación Manual
+## Instalacion del entorno
+Hay 3 maneras disponibles de instalar el proyecto
+- Instalación Manual
+ 
+Para realizar la instalacion manual del proyecto primero debera de clonar y acceder al directorio del repositorio
 
-Siga los siguientes pasos para realizar una instalación manual del proyecto:
-
-    Clonar el repositorio:
-
-`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`
-
-Acceder al directorio del repositorio:
-
-    `cd RaboDeToro-hub-1`
-
-    Seguir las instrucciones de instalación manual detalladas en la documentación oficial de [uvlhub](https://docs.uvlhub.io/installation/manual_installation).
-
-2. Instalación Mediante Script
-
-Este método automatiza el proceso de instalación con un script incluido en el repositorio.
-
-    Clonar el repositorio y acceder a él:
-
-`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`
+`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`<br>
 `cd RaboDeToro-hub-1`
 
-Ejecutar el script de configuración:
+Tras haber realizado estos pasos debera de seguir los pasos de instalacion dentro de la documentacion oficial de [uvlhub](https://docs.uvlhub.io/installation/manual_installation).
+
+- Instalación mediante script
+
+Este método automatiza el proceso de instalación con un script incluido en el repositorio, para realizar la instalacion mediante script del proyecto primero debera de clonar y acceder al directorio del repositorio
+
+`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`<br>
+`cd RaboDeToro-hub-1`
+
+Por ultimmo debera de ejecutar el script de configuración:
 
     `./setup.sh`
 
-    Nota: Si recibe un error de permisos, otorgue permisos de ejecución al script antes de ejecutarlo:
+**Warning:** Si recibe un error de permisos, otorgue permisos completos al script antes de ejecutarlo:
 
-`sudo chmod +x setup.sh`
+    `sudo chmod +x setup.sh`
 
-3. Instalación Mediante Vagrant
+3. Instalación mediante vagrant
 
 Para usar este método, debe tener Vagrant previamente instalado en su sistema. Si no lo tiene, consulte la guía en el enlace anterior.
 
-    Clonar el repositorio y acceder a él:
+Este método automatiza el proceso de instalación mediante una maquina virtual que se gestiona mediante vagrant y se provisiona del proyecto usando Ansible, para realizar la instalacion mediante vagrant debera de tener instalada la tecnologia en su ordenador, para ello puede seguir los siguientes paso:
 
-`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`
+1. Actualizar la lista de paquetes
+`sudo apt update`
+
+2. Instalar vagrant, ansible y virtualbox
+`sudo apt install vagrant ansible virtualbox`
+
+Si el paquete vagrant no está disponible tendrás que añadir manualmente el repo oficial y la clave GPG:
+
+`wget -O - https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg`
+`echo "deb [signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list`
+`sudo apt update && sudo apt install vagrant ansible virtualbox`
+
+Tras instalar vagrant debera de clonarse el repositorio
+
+`git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`<br>
 `cd RaboDeToro-hub-1`
 
-Iniciar Vagrant:
+Una vez este dentro del directorio debera de acceder al directorio de vagrant e iniciar la ejecucion del entorno vagrant:
 
-    `vagrant up`
+`cd vagrant`
+`vagrant up`
 
-    Este comando configurará automáticamente el entorno necesario para el proyecto.
+Este comando configurará automáticamente el entorno necesario para el proyecto y podra acceder a la pagina a traves de [localhost](localhost:5000).
+
 
 Ejecución de Pruebas
 
