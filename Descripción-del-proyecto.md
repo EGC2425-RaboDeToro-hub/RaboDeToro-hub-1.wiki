@@ -236,7 +236,7 @@ Tras instalar vagrant debera de clonarse el repositorio
 
 Una vez este dentro del directorio debera de acceder al directorio de vagrant e iniciar la ejecucion del entorno vagrant:
 
-`cd vagrant`
+`cd vagrant`<br>
 `vagrant up`
 
 Este comando configurará automáticamente el entorno necesario para el proyecto y podra acceder a la pagina a traves de [localhost](localhost:5000).
@@ -246,7 +246,7 @@ Ejecución de Pruebas
 
 A continuación, se describen las opciones disponibles para ejectutar los distintos tipos de pruebas:
 
-    Pruebas Unitarias:
+Pruebas Unitarias:
 
 `rosemary test`
 
