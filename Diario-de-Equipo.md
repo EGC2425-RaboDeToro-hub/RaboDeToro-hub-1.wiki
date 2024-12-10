@@ -98,5 +98,5 @@ Acuerdos:
 | Acuerdo | Descripción |
 | ------------- | ------------- |
 |2024-05-01 |Juan Antonio ha decidido realizar un script de construccion para poder montar el proyecto justo despues de clonarlo|
-|2024-05-02|Llegando a la recta final del proyecto se ha tomado la decision que los integrantes que hayan terminado todo el ccodigo por hacer se dediquen a recopilar informacion sobre otros proyectos o sobre documentacion en la wiki que nos permita agregar algo al proyecto|
-|2024-05-2| Se ha decidido publicar una pull request en el  repositorio oficial de uvlhub la cual mejora la gestion de los logs de la aplicacion, eliminandolos cada vez que se inicia la aplicacion e introduciendolos en una carpeta oculta en gitignore|
+|2024-05-02| Llegando a la recta final del proyecto se ha tomado la decision que los integrantes que hayan terminado todo el ccodigo por hacer se dediquen a recopilar informacion sobre otros proyectos o sobre documentacion en la wiki que nos permita agregar algo al proyecto|
+|2024-05-03| Se ha decidido publicar una pull request en el  repositorio oficial de uvlhub la cual mejora la gestion de los logs de la aplicacion, eliminandolos cada vez que se inicia la aplicacion e introduciendolos en una carpeta oculta en gitignore|
