@@ -35,12 +35,12 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item |
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Horas: número de horas empleadas en el proyecto
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
+  * **Horas**: número de horas empleadas en el proyecto
+  * **Commits**: solo contar los commits hechos por miembros del equipo, no lo commits previos
+  * **LoC** (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+  * **Test**: solo contar los test realizados por el equipo nuevos
+  * **Issues**: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+  * **Work Item**: principal WI del que se ha hecho cargo el miembro del proyecto
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
@@ -126,7 +126,7 @@ A lo largo de su desarrollo, **RaboDeToro-Hub1** ha incorporado varias mejoras y
 - **Integración con Vagrant**: Garantiza que todos los desarrolladores trabajen en un entorno de desarrollo homogéneo, reduciendo errores y conflictos.
 - **Automatización con GitHub Actions**: Configuración de *workflows* para automatizar pruebas, despliegues y otras tareas críticas del ciclo de desarrollo.
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 ### Metodología
 
 El desarrollo del proyecto sigue una metodología ágil que promueve la flexibilidad, la colaboración constante y la entrega iterativa de funcionalidades. Este enfoque asegura que los objetivos se logren en plazos definidos, manteniendo la calidad y alineación con los requerimientos de los usuarios. Las iteraciones del proyecto están estructuradas en milestones (M1, M2, M3), cada uno con objetivos específicos y funcionales. Cada funcionalidad se descompone en elementos manejables llamados Work Items (WI), que se asignan a los miembros del equipo para facilitar su seguimiento.
@@ -135,157 +135,276 @@ GitHub Projects actúa como la herramienta central para gestionar estas tareas, 
 
 El uso de una metodología ágil asegura que el equipo pueda adaptarse a los cambios en los requisitos y que las funcionalidades se entreguen de manera incremental, permitiendo la retroalimentación continua de los usuarios. Esta flexibilidad es clave para garantizar que el proyecto permanezca relevante y alineado con las expectativas de los stakeholders.
 
+---
 
 ### Políticas del Equipo
 Las políticas internas son esenciales para mantener la cohesión del equipo y garantizar la calidad del código. Estas políticas se aplican al manejo de ramas, commits, pull requests y el estilo de programación, creando un estándar que asegura la claridad y la eficiencia en el trabajo colaborativo.
 
-    Política de Ramas:
-    El control de versiones es una parte fundamental del desarrollo, y para ello se utilizan ramas específicas con roles claramente definidos:
-        main: Contiene el código listo para producción, estable y funcional.
-        develop: Incluye el código en desarrollo, donde se integran los cambios de las ramas feature.
-        feature/xxx: Cada funcionalidad o cambio importante se desarrolla en su propia rama, nombrada de manera descriptiva.
 
+#### Política de Ramas:
+El equipo adopta la estrategia GitFlow para la gestión de ramas. Esto permite un desarrollo estructurado y un control eficiente de las funcionalidades en desarrollo y las correcciones en producción. Se distinguen dos tipos principales de ramas:
+* **Ramas principales**
+
+        - main: Contiene el código en producción, siempre en su versión más estable.
+        - develop: Incluye el código en desarrollo, donde se integran las funcionalidades antes de fusionarlas con la rama main.
+        
+* **Ramas de soporte**
+  
+       - feature/nombre-funcionalidad/numero-issue: Utilizadas para desarrollar nuevas funcionalidades. 
+           Se crean a partir de develop y, al completar la funcionalidad, se fusionan de vuelta en ella.
+       - hotfix/nombre-error: Utilizadas para solucionar errores críticos en producción. 
+           Estas ramas se crean a partir de main y se fusionan tanto en main como en develop tras resolver el problema.
    Este sistema asegura que los desarrolladores trabajen de manera aislada en funcionalidades específicas, reduciendo el riesgo de conflictos al integrar el código y garantizando un proceso de revisión más ordenado.
-    Commits:
-        Seguir el estándar Conventional Commits.
-        Ejemplo: feat: add advanced filtering functionality.
-                 Descripción.
-                 Refs #numero-issue
 
-    Pull Requests:
+##### Cómo desarrollar ramas `feature`
+Cuando se vaya a desarrollar una nueva funcionalidad, se creará una rama
+de feature a partir de la rama develop con el siguiente comando:
+
+`git checkout -b feature/nombre-de-la-funcionalidad/numero-issue develop`
+
+Una vez que la funcionalidad esté completada se creará una pull request de nuestra rama de feature a la rama develop, incluyendo el nombre del issue al final del nombre de la pull request:
+
+`git push origin feature/nombre-de-la-funcionalidad/numero-issue`
+
+Para revisar la pull request y fusionarla en la rama **develop**, se seguirá el proceso de revisión por pares.
+
+
+#### Política de Commits 
+Los mensajes de commit son fundamentales para comunicar los cambios realizados. El equipo sigue las siguientes reglas:
+- Separar el asunto del cuerpo con una línea en blanco.
+- Limitar el asunto a 50 caracteres.
+- Usar el modo imperativo en la línea del asunto (e.g., "Añadir", "Corregir").
+- Escribir en mayúscula la primera letra del asunto.
+- Evitar puntos finales en el asunto.
+- Ajustar el cuerpo del commit a 72 caracteres por línea.
+
+Además, se utiliza la convención **Conventional Commits** con prefijos que identifican el tipo de cambio: 
+- **feat:** Para nuevas funcionalidades.
+- **fix:** Para correcciones de errores.
+- **docs:** Para modificaciones en la documentación.
+- **style:** Para cambios de formato o estilo que no afectan la lógica.
+- **test:** Para la adición o mejora de pruebas.
+
+      Ejemplo: feat: Añadir función de inicio de sesión.
+               Este commit implementa una función que permite a los usuarios
+               iniciar sesión utilizando su correo electrónico y contraseña.
+               Refs #16
+
+
+#### Política de Pull Requests:
+Cada cambio en el código se somete a un proceso de revisión por pares antes de integrarse en las ramas principales. El proceso incluye:
+- Solicitar revisión a un miembro del equipo
+- El revisor realiza comentarios o sugiere cambios.
+- El autor implementa las modificaciones solicitadas.
+- Si el revisor aprueba, la pull request se fusiona con la rama correspondiente.
+
+Este sistema asegura que cada cambio sea revisado desde múltiples perspectivas, lo que reduce errores y mejora la calidad general del proyecto.
         Revisión obligatoria por al menos un miembro del equipo.
         Resolución de conflictos antes de fusionar.
 
-    Código
-        Funciones claras y comentadas.
 
-Flujo de Trabajo
+#### Política de Código
+Se creará un código limpio, utilizando el estilo de escritura **camelCase**, con funciones atómicas que realicen una única tarea.
+El código estará comentado de manera precisa y necesaria para facilitar su
+comprensión. Además, los nombres de las variables deben ser descriptivos
+y justificados.
 
-    Crear Work Items en GitHub con descripciones claras y asignaciones.
-    Implementar cambios en ramas feature y realizar commits atómicos.
-    Ejecutar pruebas unitarias, de integración, selenium y de carga.
-    Revisar pull requests y fusionar en develop. Posteriormente, se fusionará con main.
-    Automatizar despliegues en Render con workflows.
+---
 
-Ejemplo de Proceso
+### Flujo de Trabajo
 
-Funcionalidad: Ordenar datasets por fecha.
+El flujo de trabajo estándar sigue estos pasos para asegurar la eficiencia y la calidad:
+1. **Planificación:** Se crean Work Items en GitHub con descripciones claras y responsables asignados.
+2. **Desarrollo en ramas feature:** Los dearrolladores trabajan en ramas específicas para cada funcionalidad, realizando commits atómicos según las plíticas establecidas.
+3. **Pruebas:** Los cambios se someten a pruebas rigurosas, incluyendo:
+  - **Pruebas unitarias:** Para validar la funcionalidad individual de los módulos.
+  - **Pruebas de integración:** Para garantizar la correcta interacción entre módulos
+  - **Pruebas de interfaz con Selenium:** Para verificar la experiencia del usuario.
+  - **Pruebas de carga con Locust:** Para evaluar el rendimiento en diferentes escenarios.
+4. **Revisión y fusión**: Se envían pull request para revisión y, tras su aprobación, los cambios se fusionan en `develop`y eventualmente en `main`.
+5. **Despliegue automatizado:** Lo cambios en `main` desencadenan workflows que automatizan el despliegue en Render.
 
-    Crear un Work Item en GitHub: "WI-Download all datasets".
-    Rama: feature/download-all-datasets/numeroissue.
-    Actualizar modelo, controlador y vistas.
-    Pruebas selenium con Rosemary Selenium, pruebas unitarias, de integración y de carga con Locust.
-    Revisar y desplegar cambios a producción mediante workflows.
+---
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-Herramientas y Configuración
+### Ejemplo de Proceso
 
-    IDE: Visual Studio Code.
-    Base de Datos: PostgreSQL (producción), SQLite (desarrollo).
-    Pruebas: Locust (carga), pytest (unitarias e integración), Rosemary Selenium (funcionales).
-    Automatización: Workflows de GitHub Actions.
-    Contenedores: Docker y Docker Compose para pruebas de integración.
-    Vagrant: Para crear entornos homogéneos.
+#### Funcionalidad: Ordenar datasets por fecha.
+1. **Creación del Work Item:** Se documenta la tarea en GitHub como "Ordenar datasets por fecha", asignándola a un desarrollador.
+2. **Creación de la rama:**
+`git checkout -b feature/ordenar-datasets-por-fecha/1 develop`
+3. **Implementación:**
+- Se actualiza el modelo para soportar ordenación por fecha.
+- Se modifica el controlador y las vistas para aceptar y mostrar la ordenación
+4. **Pruebas**:
+- Se escriben pruebas unitarias y de integración.
+- Las pruebas de Selenium verifican la funcionalidad en la interfaz.
+- Locust simula múltiples usuarios realizando ordenaciones simultáneamente.
+5. **Revisión:**
+- Se envía una pull requiest a `develop`, solicitando revisión.
+- Tras la aprobación, los cambios se fusionan y se despliegan automáticamente.
 
-## Instalacion del entorno
-Hay 3 maneras disponibles de instalar el proyecto
-- Instalación Manual
+## Entorno de desarrollo
+### Herramientas y Configuración
+#### 1. IDE: Visual Studio Code
+**Visual Studio Code (VS Code)** es el entorno de desarrollo integrado (IDE) principal utilizado en el proyecto. Este IDE fue elegido por sus extensiones versátiles, su rendimiento y su capacidad para integrarse con herramientas de desarrollo modernas. 
+
+Algunas de las extensiones clave utilizadas son:
+- **Python:** Para soporte avanzado de desarrollo en Python, incluyendo depuración, linting y formateo de código.
+- **Docker:** Para manejar contenedores directamente desde el IDE.
+
+VS Code también está configurado con ajustes específicos del proyecto, como tareas integradas para ejecutar pruebas o compilar el código.
+
+#### 2. Base de Datos
+El proyecto utiliza dos bases de datos en diferentes etapas del desarrollo:
+- **PostgreSQL:** Es la base de datos utilizada en el entorno de producción. Esta base de datos se seleccionó por su robustez, escalabilidad y características avanzadas, como transacciones ACID.
+- **SQLite:** Es la base de datos en el entorno de desarrollo. SQLite es ideal en esta etapa por ser liviana y no requerir configuraciones complejas, lo que acelera el proceso de desarrollo.
+
+#### 3. Pruebas
+Para asegurar la calidad del código y el correcto funcionamiento de las funcionalidades, el proyecto incluye un conjunto robusto de herramientas de prueba, que cubren diferentes niveles de verificación:
+
+- **Pruebas de carga con Locust**: Se utiliza **Locust** para realizar pruebas de carga y medir el rendimiento del sistema bajo condiciones de estrés. Estas pruebas son cruciales para identificar cuellos de botella y garantizar que el sistema pueda manejar un alto columen de usuarios concurrentes sin degradar su rendimiento.
+- **Pruebas unitarias e integración con pytest**: **pytest** es el marco principal para ejecutar pruebas unitarias e integración. Este framework fue elegido por su simplicidad y capacidad para extenderse con plugins. Cada módulo del sistema tiene pruebas diseñadas para verificar su funcionalidad individual, mientras que las pruebas de integración aseguran que diferentes módulos trabajen correctamente en conjunto.
+- **Pruebas funcionales con Rosemary Selenium**: **Rosemary Selenium** permite automatizar pruebas de interfaz de usuario (UI), simulando interacciones reales de los usuarios con la aplicación. Estas pruebas verifican que los flujos de trabajo principales (como el inicio de sesión o la ordenación de datasets) se comporten como se espera en los navegadores soportados.
  
-Para realizar la instalacion manual del proyecto primero debera de clonar y acceder al directorio del repositorio
+Para las pruebas funcionales y de integración el equipo utiliza contenedores Docker y Docker Compose, que replican el entorno de producción, asegurando que las pruebas sean consistentes y representativas.
+
+#### 4. Automatización: Workflows de GitHub Actions
+La automatización es un componente esencial para garantizar la eficiencia del equipo. Los **workflows de GitHub Actions** manejan tareas como:
+- Ejecución de pruebas unitarias e integración en cada commit.
+- Construcción y despliegue del sistema en los entornos de desarrollo y producción.
+- Análisis de calidad del código con herramientas como Codacy o SonarQube.
+
+Estos workflows están configurados para ejecutarse automáticamente al realizar cambios en las ramas principales (`main` y `develop`), brindando retroalimentación inmediata sobre el impacto de los cambios realizados.
+
+    
+#### 5. Contenedores: Docker y Docker Compose
+El uso de **Docker** asegura que el entorno de desarrollo y prueba sea consistente en todas las máquinas del equipo. Los desarrolladores pueden levantar servicios como bases de datos, servidores web y aplicaciones utilizando **Docker Compose**, lo que simplifica la configuración inicial y evita conflictos entre entornos.
+
+Por ejemplo, un archivo `docker-compose.yml` puede levantar instancias de PostgreSQL, un servidor NGINX y la aplicación Python con un solo comando:
+`docker-compose up`
+
+Esta configuración no solo simplifica el desarrollo local, sino que también se utiliza en las pruebas de integración para garantizar que todos los componentes del sistema interactúen correctamente.
+
+#### 6.Vagrant
+**Vagrant** es una herramienta utilizada para crear entornos virtualizados homogéneos. Este enfoque es especialmente útil para configurar entornos de desarrollo en sistemas operativos diferentes, asegurando que todos los desarrolladores trabajen en un entorno idéntico, independientemente de su plataforma local.
+
+La configuración de Vagrant incluye:
+- Instalación de dependencias como Python, PostgreSQL y Docker.
+- Scripts de provisión que configuran automáticamente el entorno al levantar la máquina virtual.
+Por ejemplo, con el comando `vagrant up` se levanta una máquina virtual completamente configurada, eliminando las discrepancias entre entornos locales.
+
+### Ventajas del Entorno de Desarrollo
+La configuración descrita presenta múltiples ventajas para el equipo:
+- **Consistencia:** El uso de Docker y Vagrant garantiza que el entorno de desarrollo sea el mismo para todos los desarrolladores.
+- **Eficiencia:** Herramientas como VS Code, workflows automatizados y Docker Compose reducen el tiempo invertido en tareas repetitivas.
+- **Calidad:** Las pruebas automatizadas y la revisión de calidad del código aseguran que los cambios sean estables y cumplan con los estándares establecidos.
+- **Escalabilidad:** Al utilizar PostgreSQL y herramientas de pruebas de carga, el sistema está preparado para manejar un crecimiento en usuarios y datos.
+
+## Instalación del entorno
+Hay 3 maneras disponibles de instalar el proyecto:
+- **Instalación Manual**
+ 
+Para realizar la instalación manual del proyecto primero deberá clonar y acceder al directorio del repositorio
 
 `git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`<br>
 `cd RaboDeToro-hub-1`
 
-Tras haber realizado estos pasos debera de seguir los pasos de instalacion dentro de la documentacion oficial de [uvlhub](https://docs.uvlhub.io/installation/manual_installation).
+Tras haber realizado estos pasos deberá de seguir los pasos de instalación dentro de la documentación oficial de [uvlhub](https://docs.uvlhub.io/installation/manual_installation).
 
-- Instalación mediante script
+- **Instalación mediante script**
 
-Este método automatiza el proceso de instalación con un script incluido en el repositorio, para realizar la instalacion mediante script del proyecto primero debera de clonar y acceder al directorio del repositorio
+Este método automatiza el proceso de instalación con un script incluido en el repositorio, para realizar la instalación mediante script del proyecto primero deberá clonar y acceder al directorio del repositorio
 
 `git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`<br>
 `cd RaboDeToro-hub-1`
 
-Por ultimmo debera de ejecutar el script de configuración:
+Por último deberá ejecutar el script de configuración:
 
     `./setup.sh`
 
-**Warning:** Si recibe un error de permisos, otorgue permisos completos al script antes de ejecutarlo:
+**Warning:** Si recibe un error de permisos, otorgue permisos completos al script antes de ejecutarlo con el comando:
 
     `sudo chmod +x setup.sh`
 
-3. Instalación mediante vagrant
+- **Instalación mediante Vagrant**
 
-Para usar este método, debe tener Vagrant previamente instalado en su sistema. Si no lo tiene, consulte la guía en el enlace anterior.
+Para usar este método, debe tener **Vagrant** previamente instalado en su sistema. Si no lo tiene, consulte la guía en el enlace anterior.
 
-Este método automatiza el proceso de instalación mediante una maquina virtual que se gestiona mediante vagrant y se provisiona del proyecto usando Ansible, para realizar la instalacion mediante vagrant debera de tener instalada la tecnologia en su ordenador, para ello puede seguir los siguientes paso:
+Este método automatiza el proceso de instalación mediante una máquina virtual que se gestiona mediante Vagrant y se provisiona del proyecto usando Ansible, para realizar la instalación mediante Vagrant deberá tener instalada la tecnología en su ordenador, para ello puede seguir los siguientes paso:
 
-1. Actualizar la lista de paquetes
+**1. Actualizar la lista de paquetes**
+
 `sudo apt update`
 
-2. Instalar vagrant, ansible y virtualbox
+**2. Instalar vagrant, ansible y virtualbox**
+
 `sudo apt install vagrant ansible virtualbox`
 
-Si el paquete vagrant no está disponible tendrás que añadir manualmente el repo oficial y la clave GPG:
+Si el paquete **vagrant ** no está disponible tendrá que ser añadido manualmente el repositorio oficial y la clave GPG:
 
 `wget -O - https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg`
 `echo "deb [signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list`
 `sudo apt update && sudo apt install vagrant ansible virtualbox`
 
-Tras instalar vagrant debera de clonarse el repositorio
+Tras instalar Vagrant deberá clonarse el repositorio
 
 `git clone https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1.git`<br>
 `cd RaboDeToro-hub-1`
 
-Una vez este dentro del directorio debera de acceder al directorio de vagrant e iniciar la ejecucion del entorno vagrant:
+Una vez dentro del directorio deberá acceder al directorio de Vagrant e iniciar la ejecución del entorno Vagrant:
 
 `cd vagrant`<br>
 `vagrant up`
 
-Este comando configurará automáticamente el entorno necesario para el proyecto y podra acceder a la pagina a traves de [localhost](localhost:5000).
+Este comando configurará automáticamente el entorno necesario para el proyecto y podrá acceder a la página a través de [localhost](localhost:5000).
 
 
-Ejecución de Pruebas
+## Ejecución de Pruebas
 
-A continuación, se describen las opciones disponibles para ejectutar los distintos tipos de pruebas:
+A continuación, se señalas las opciones de comandos disponibles para ejecutar los distintos tipos de pruebas:
 
-Pruebas Unitarias:
+- **Pruebas Unitarias**:
 
 `rosemary test`
 
-Pruebas de Cobertura:
+- **Pruebas de Cobertura**:
 
 `rosemary coverage`
 
-Pruebas de Selenium:
+- **Pruebas de Selenium:**
 
 `rosemary selenium`
 
-Pruebas de Carga:
+- **Pruebas de Carga:**
 
 `rosemary locust`
 
 
-### Ejercicio de propuesta de cambio
-Cambio Propuesto
+## Ejercicio de propuesta de cambio
+### Cambio Propuesto
 
 Añadir notificaciones para informar a los usuarios sobre nuevos datasets en sus comunidades.
-Pasos para Implementar el Cambio
+### Pasos para Implementar el Cambio
 
-    Crear WI y Rama: git checkout -b feature/community-notifications
+- **Crear WI y Rama**: 
+  git checkout -b feature/community-notifications
 
-Actualizar Modelo: Añadir una tabla notifications con usuario, mensaje y timestamp.
+- **Actualizar Modelo**: Añadir una tabla notifications con usuario, mensaje y timestamp.
 
-Modificar Controlador: Lógica para crear y enviar notificaciones.
+- **Modificar Controlador**: Lógica para crear y enviar notificaciones.
 
-Actualizar Vistas: Añadir una sección para notificaciones.
+- **Actualizar Vistas**: Añadir una sección para notificaciones.
 
-Escribir Pruebas: Pruebas funcionales con Selenium, pruebas unitarias, pruebas de integración y pruebas de carga Locust.
+- **Escribir Pruebas**: Pruebas funcionales con Selenium, pruebas unitarias, pruebas de integración y pruebas de carga Locust.
 
-Integración y Despliegue: Revisar pull request.
+- **Integración y Despliegue**: Revisar pull request.
                           Fusionar y desplegar con Render. 
 
-### Conclusiones y trabajo futuro
+## Conclusiones y trabajo futuro
 Hemos llegado a diversas conclusiones relacionadas con temas como el trabajo en equipo, la gestión del código o tecnologías relacionadas con el despliegue y automatización.
-Hemos aprendido como el trabajo en equipo a veces es mejor que el trabajo en solitario, sobre todo en el momento tareas complejas que previas a su realización necesitan un análisis complejo para una correcta planificación y ejecución. Tambien hemos aprendido herramientas que pueden ayudar al despliegue y gestion de workflows de manera fácil, como Docker o Render, las cuales han permitido correr la aplicación para que sea visible en Internet.
-Cabe destacar también la importancia de los workflows para la automatización de procesos repetitivos como el test de las pruebas de código y a la gestion de la integración continua (CI/CD) asegurando un proceso fiable de pruebas, integración y despliegue de la aplicación.
+
+Hemos aprendido como el trabajo en equipo a veces resulta ser más productivo que el trabajo en solitario, sobre todo en el momento tareas complejas que previas a su realización necesitan un análisis complejo para una correcta planificación y ejecución. También se ha adquirido conocimiento sobre herramientas que pueden ayudar al despliegue y gestión de workflows de manera fácil, como Docker o Render, las cuales han permitido correr la aplicación para que sea visible en Internet.
+
+Cabe destacar también la importancia de los workflows para la automatización de procesos repetitivos como el test de las pruebas de código y a la gestión de la integración continua (CI/CD) asegurando un proceso fiable de pruebas, integración y despliegue de la aplicación.
+
 Nos llevamos de este proyecto valiosas lecciones para los siguientes proyectos, como la gestión de las migraciones de la base de datos o la importancia de la planificación previa.
