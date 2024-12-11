@@ -30,7 +30,7 @@ G1: Evolución y Gestión de la Configuración<br>
 <h1>ACTAS</h1>
 <h2>ACTA 2024-01</h2>
 
-Con motivo de iniciar el proyecto, tener acordado los miembros, las políticas a seguir y los Work Items que realizara cada miembro da lugar la primera reunion del equipo.
+Con motivo de iniciar el proyecto, tener acordado los miembros, las políticas a seguir y los Work Items que realizará cada miembro da lugar la primera reunión del equipo.
 
 Asistentes: Todos los miembros del equipo
 
@@ -45,11 +45,11 @@ Acuerdos:
 
 <h2>ACTA 2024-02</h2>
 
-Para llevar los documentos y tener en común las ideas para el M2 nos reunimos a través de discord, además de saber si alguno necesita ayuda con sus tareas o Work Items.
+Para llevar los documentos y tener en común las ideas para el M2 nos reunimos a través de la aplicación `Discord`, además de saber si alguno necesita ayuda con sus tareas o Work Items.
 
-Asistentes: Todos los miembros del equipo
+Asistentes: Todos los miembros del equipo.
 
-Tipo: Virtual
+Tipo: Virtual.
 
 Acuerdos:
 | Acuerdo | Descripción |
@@ -60,7 +60,7 @@ Acuerdos:
 
 <h2>ACTA 2024-03</h2>
 
-Tras el M2 decidimos preguntar al tutor por un problema que teníamos sobre las migraciones del proyecto, esto de paso se aprovechó para tener una reunion sobre lo que íbamos a hacer ahora
+Tras el M2 decidimos preguntar al tutor por un problema que teníamos sobre las migraciones del proyecto, esto de paso se aprovechó para tener una reunión sobre lo próximo a realizar.
 
 Asistentes: Todos los miembros del equipo
 
@@ -74,29 +74,29 @@ Acuerdos:
 
 <h2>ACTA 2024-04<h2>
 
-Nos hemos reunido para poder organizar las reuniones de seguimiento y hemos llegado a los siguientes acuerdo.
+Nos hemos reunido para poder organizar las reuniones de seguimiento y hemos llegado a los siguientes acuerdos.
 
-Asistentes: Todos los miembros del equipo
+Asistentes: Todos los miembros del equipo.
 
-Tipo: Virtual
+Tipo: Virtual.
 
 Acuerdos:
 | Acuerdo | Descripción |
 | ------------- | ------------- |
-|2024-04-01 |Para poder realizar las clases de seguimiento se ha tomado la decision de subir la rama develop a la rama main antes de tiempo de manera excepcional|
-|2024-04-02|Se ha tomado la decision de crear una rama en la que se realizaran tests de los modulos no relacionados con las funcionalidades realizadas para mejorar la cobertura general, ademas de arreglar los estilos de los archivos|
+|2024-04-01 |Para poder realizar las clases de seguimiento se ha tomado la decisión de subir la rama `develop` a la rama `main` antes de tiempo de manera excepcional|
+|2024-04-02|Se ha tomado la decisión de crear una rama en la que se realizaran tests de los módulos no relacionados con las funcionalidades realizadas para mejorar la cobertura general, ademas de arreglar los estilos de los archivos|
 
 <h2>ACTA 2024-05<h2>
 
 Nos hemos reunido para poder organizar las reuniones de seguimiento y hemos llegado a los siguientes acuerdo.
 
-Asistentes: Todos los miembros del equipo
+Asistentes: Todos los miembros del equipo.
 
-Tipo: Presencial
+Tipo: Presencial.
 
 Acuerdos:
 | Acuerdo | Descripción |
 | ------------- | ------------- |
-|2024-05-01 |Juan Antonio ha decidido realizar un script de construccion para poder montar el proyecto justo despues de clonarlo|
-|2024-05-02| Llegando a la recta final del proyecto se ha tomado la decision que los integrantes que hayan terminado todo el ccodigo por hacer se dediquen a recopilar informacion sobre otros proyectos o sobre documentacion en la wiki que nos permita agregar algo al proyecto|
-|2024-05-03| Se ha decidido publicar una pull request en el  repositorio oficial de uvlhub la cual mejora la gestion de los logs de la aplicacion, eliminandolos cada vez que se inicia la aplicacion e introduciendolos en una carpeta oculta en gitignore|
+|2024-05-01 |Juan Antonio ha decidido realizar un script de construcción para poder montar el proyecto justo despues de clonarlo|
+|2024-05-02| Llegando a la recta final del proyecto se ha tomado la decisión que los integrantes que hayan terminado todo el ccodigo por hacer se dediquen a recopilar información sobre otros proyectos o sobre documentación en la `wiki` que nos permita agregar algo al proyecto|
+|2024-05-03| Se ha decidido publicar una pull request en el  repositorio oficial de **uvlhub** la cual mejora la gestión de los `logs` de la aplicación, eliminándolos cada vez que se inicia la aplicación e introduciéndolos en una carpeta oculta en `gitignore`|
