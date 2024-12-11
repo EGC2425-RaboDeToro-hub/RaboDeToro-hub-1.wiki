@@ -23,7 +23,7 @@ G1: Evolución y gestión de la configuración
 | [Suarez Linares, Paula María](https://github.com/pausualin) | 6 |
 
 ## Introducción
-Esta es la wiki de RaboDeToro, un proyecto que pretende añadir funcionalidades a la pagina de uvlhub para mejorar la disponibilidad y el libre acceso a los datasets, tanto en la wiki como en la carpeta de docs aparecera informacion relevante y referente a como se han realizado los cambios y que se ha realizado, ademas de como se deberán de realizar cambios futuros dentro de RaboDeToro
+Esta es la wiki de RaboDeToro, un proyecto que pretende añadir funcionalidades a la página de uvlhub para mejorar la disponibilidad y el libre acceso a los datasets, tanto en la wiki como en la carpeta de `docs` aparecerá información relevante y referente a coómo se han realizado los cambios y qué se ha realizado, además de cómo se deberán de realizar cambios futuros dentro de RaboDeToro
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/EGC2425-RaboDeToro-hub/RaboDeToro-hub-1) 
