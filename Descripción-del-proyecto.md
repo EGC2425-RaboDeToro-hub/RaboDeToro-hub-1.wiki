@@ -1,6 +1,6 @@
 <br>
 <div align=center>
-<h1>Descripcion del Proyecto</h1>
+<h1>Descripción del Proyecto</h1>
 </div>
 <br>
 <div align=center>
@@ -19,10 +19,10 @@ G1: Evolución y Gestión de la Configuración<br>
 6. [Ejercicio de Propuesta de Cambio](#ejercicio-de-propuesta-de-cambio)
 7. [Conclusiones y Trabajo Futuro](#conclusiones-y-trabajo-futuro)
 
+---
 
 ## Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -42,8 +42,78 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * **Issues**: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * **Work Item**: principal WI del que se ha hecho cargo el miembro del proyecto
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+---
+
+## Resumen ejecutivo 
+
+Este documento detalla el desarrollo, implementación y gestión del proyecto **RaboDeToro-hub**, una plataforma diseñada una plataforma diseñada para la interacción y gestión de datos comunitarios. Se abordan aspectos clave como la metodología ágil, políticas de equipo, flujos de trabajo, entorno de desarrollo, instalación, pruebas, una propuesta de mejora y las conclusiones obtenidas.
+
+### Metodologías de Desarrollo 
+
+El proyecto adopta una metodología ágil que permite la entrega iterativa de funcionalidades mediante **milestones** y **Work Items** (WIs). GitHub Projects centraliza la gestión de tareas, facilitando el seguimiento del progreso y la resolución de bloqueos. Esta metodología garantiza flexibilidad ante cambios, alineación con los objetivos del proyecto y una retroalimentación continua de los usuarios.
+
+### Políticas del Equipo
+Se establecen políticas claras para asegurar la cohesión y calidad del código:
+
+- **Gestión de ramas**: Uso del modelo GitFlow, con ramas específicas para funcionalidades (feature), correcciones críticas (hotfix), desarrollo (develop) y producción (main).
+- **Commits**: Aplicación de estándares como Conventional Commits para mensajes claros y consistentes.
+- **Pull Requests**: Revisión por pares obligatoria antes de fusionar cambios, garantizando calidad y reduciendo errores.
+- **Estilo de Código**: Código limpio y bien comentado, con nombres descriptivos y funciones atómicas.
+
+---
+
+### Flujo de Trabajo
+El flujo de trabajo consta de:
+
+- **Planificación**: Creación de WIs detallados en GitHub.
+- **Desarrollo**: Uso de ramas específicas y commits atómicos.
+- **Pruebas**: Pruebas unitarias, de integración, funcionales y de carga con herramientas como **pytest**, **Selenium** y **Locust**.
+- **Revisión y Fusión**: Pull requests revisadas y aprobadas antes de fusionar.
+- **Despliegue**: Automatización del despliegue con **workflows** de GitHub Actions.
+- **Ejemplo práctico**: La funcionalidad "Ordenar datasets por fecha" incluye la planificación, desarrollo, pruebas y despliegue automatizado.
+
+### Entorno de Trabajo
+El entorno está diseñado para garantizar consistencia, eficiencia y escalabilidad:
+
+- **IDE**: Visual Studio Code con extensiones para Python y Docker.
+- **Bases de Datos**: PostgreSQL en producción y SQLite en desarrollo.
+- **Pruebas**: Integración de pytest, Selenium y Locust.
+- **Automatización**: Workflows de GitHub Actions para CI/CD.
+- **Contenedores y Virtualización**: Uso de Docker y Vagrant para replicar entornos consistentes.
+- **Ventajas**: Facilita la colaboración, reduce errores de configuración y asegura un rendimiento estable.
+
+### Instalación del Proyecto
+Se ofrecen tres métodos para instalar el entorno:
+
+- **Instalación Manual**: Clonar el repositorio y seguir la documentación oficial.
+- **Instalación Automática**: Uso de un script (setup.sh) para automatizar el proceso.
+- **Instalación con Vagrant**: Configuración mediante una máquina virtual automatizada con Ansible.
+
+### Ejecución de Pruebas 
+El proyecto incluye comandos específicos para ejecutar diferentes tipos de pruebas:
+
+- **Unitarias**: Validan módulos individuales.
+- **Cobertura**: Evalúan la calidad del código.
+- **Funcionales**: Automatizadas con Selenium para probar la interfaz de usuario.
+- **Carga**: Simulación de usuarios concurrentes con Locust.
+
+### Propuesta de Cambio
+Se propone implementar notificaciones para informar a los usuarios sobre nuevos datasets en sus comunidades. Los pasos incluyen:
+
+- **Modelo**: Añadir una tabla notifications.
+- **Controlador**: Lógica para gestionar notificaciones.
+- **Vistas**: Sección para mostrar notificaciones.
+- **Pruebas**: Validación funcional y de rendimiento.
+- **Integración**: Revisión de pull requests y despliegue automático.
+
+### Conclusiones y Trabajo Futuro
+El proyecto resalta la importancia del trabajo colaborativo, la planificación estratégica y el uso de herramientas modernas como Docker y workflows CI/CD.
+
+Se identificaron áreas clave para mejorar en proyectos futuros, como la gestión de migraciones de bases de datos y la optimización de la infraestructura para garantizar escalabilidad y calidad.
+
+El equipo ha adquirido habilidades y prácticas que fortalecen su capacidad para enfrentar desafíos en futuros desarrollos tecnológicos.
+
+---
 
 ## Descripción del sistema
 
@@ -72,7 +142,6 @@ La interacción entre usuarios es clave en este sistema. Cada perfil incluye inf
 - **Improve Search: Optimización de búsqueda con filtros avanzados por tamaño y fecha:**
 Además de los filtros por características y productos, esta funcionalidad permite a los usuarios refinar las búsquedas por tamaño de archivo, tipo de contenido y fecha de creación. Esto es especialmente útil para encontrar datasets más recientes o relevantes en un área específica.
 
----
 
 ### Arquitectura del Sistema
 
@@ -86,8 +155,6 @@ La capa de vistas está diseñada para ofrecer interfaces dinámicas y adaptativ
 
 - **Controlador (Controller):** 
 Los controladores contienen la lógica del negocio y actúan como intermediarios entre las vistas y los modelos. Se encargan de procesar solicitudes HTTP, realizar validaciones y coordinar la interacción entre los modelos y las vistas. Por ejemplo, el controlador de "Download All Datasets" gestiona la solicitud de descarga, comprime los archivos y devuelve la respuesta adecuada al usuario.
-
----
 
 ### Relación con Subsistemas
 
@@ -108,7 +175,6 @@ Utilizado para mantener un entorno de desarrollo homogéneo entre todos los desa
 - **GitHub Actions:**
 Automatiza pruebas, despliegues e integración continua (**CI/CD**). Los *workflows* configurados en **GitHub Actions** permiten que cada cambio en el código pase por un proceso de validación exhaustivo antes de ser integrado en la rama principal.
 
----
 
 ### Cambios Realizados
 
@@ -126,6 +192,8 @@ A lo largo de su desarrollo, **RaboDeToro-Hub1** ha incorporado varias mejoras y
 - **Integración con Vagrant**: Garantiza que todos los desarrolladores trabajen en un entorno de desarrollo homogéneo, reduciendo errores y conflictos.
 - **Automatización con GitHub Actions**: Configuración de *workflows* para automatizar pruebas, despliegues y otras tareas críticas del ciclo de desarrollo.
 
+---
+
 ## Visión global del proceso de desarrollo
 ### Metodología
 
@@ -134,8 +202,6 @@ El desarrollo del proyecto sigue una metodología ágil que promueve la flexibil
 GitHub Projects actúa como la herramienta central para gestionar estas tareas, organizando los Work Items en columnas como To Do, In Progress, Test, In Review, y Done. Esta visualización del flujo de trabajo no solo ayuda a priorizar tareas, sino que también permite a los integrantes del equipo identificar bloqueos rápidamente y mantener una comunicación abierta sobre el progreso.
 
 El uso de una metodología ágil asegura que el equipo pueda adaptarse a los cambios en los requisitos y que las funcionalidades se entreguen de manera incremental, permitiendo la retroalimentación continua de los usuarios. Esta flexibilidad es clave para garantizar que el proyecto permanezca relevante y alineado con las expectativas de los stakeholders.
-
----
 
 ### Políticas del Equipo
 Las políticas internas son esenciales para mantener la cohesión del equipo y garantizar la calidad del código. Estas políticas se aplican al manejo de ramas, commits, pull requests y el estilo de programación, creando un estándar que asegura la claridad y la eficiencia en el trabajo colaborativo.
@@ -209,7 +275,6 @@ El código estará comentado de manera precisa y necesaria para facilitar su
 comprensión. Además, los nombres de las variables deben ser descriptivos
 y justificados.
 
----
 
 ### Flujo de Trabajo
 
@@ -223,8 +288,6 @@ El flujo de trabajo estándar sigue estos pasos para asegurar la eficiencia y la
   - **Pruebas de carga con Locust:** Para evaluar el rendimiento en diferentes escenarios.
 4. **Revisión y fusión**: Se envían pull request para revisión y, tras su aprobación, los cambios se fusionan en `develop`y eventualmente en `main`.
 5. **Despliegue automatizado:** Lo cambios en `main` desencadenan workflows que automatizan el despliegue en Render.
-
----
 
 ### Ejemplo de Proceso
 
@@ -243,9 +306,11 @@ El flujo de trabajo estándar sigue estos pasos para asegurar la eficiencia y la
 - Se envía una pull requiest a `develop`, solicitando revisión.
 - Tras la aprobación, los cambios se fusionan y se despliegan automáticamente.
 
+---
+
 ## Entorno de desarrollo
 ### Herramientas y Configuración
-#### 1. IDE: Visual Studio Code
+#### IDE: Visual Studio Code
 **Visual Studio Code (VS Code)** es el entorno de desarrollo integrado (IDE) principal utilizado en el proyecto. Este IDE fue elegido por sus extensiones versátiles, su rendimiento y su capacidad para integrarse con herramientas de desarrollo modernas. 
 
 Algunas de las extensiones clave utilizadas son:
@@ -254,12 +319,12 @@ Algunas de las extensiones clave utilizadas son:
 
 VS Code también está configurado con ajustes específicos del proyecto, como tareas integradas para ejecutar pruebas o compilar el código.
 
-#### 2. Base de Datos
+#### Base de Datos
 El proyecto utiliza dos bases de datos en diferentes etapas del desarrollo:
 - **PostgreSQL:** Es la base de datos utilizada en el entorno de producción. Esta base de datos se seleccionó por su robustez, escalabilidad y características avanzadas, como transacciones ACID.
 - **SQLite:** Es la base de datos en el entorno de desarrollo. SQLite es ideal en esta etapa por ser liviana y no requerir configuraciones complejas, lo que acelera el proceso de desarrollo.
 
-#### 3. Pruebas
+#### Pruebas
 Para asegurar la calidad del código y el correcto funcionamiento de las funcionalidades, el proyecto incluye un conjunto robusto de herramientas de prueba, que cubren diferentes niveles de verificación:
 
 - **Pruebas de carga con Locust**: Se utiliza **Locust** para realizar pruebas de carga y medir el rendimiento del sistema bajo condiciones de estrés. Estas pruebas son cruciales para identificar cuellos de botella y garantizar que el sistema pueda manejar un alto columen de usuarios concurrentes sin degradar su rendimiento.
@@ -268,7 +333,7 @@ Para asegurar la calidad del código y el correcto funcionamiento de las funcion
  
 Para las pruebas funcionales y de integración el equipo utiliza contenedores Docker y Docker Compose, que replican el entorno de producción, asegurando que las pruebas sean consistentes y representativas.
 
-#### 4. Automatización: Workflows de GitHub Actions
+#### Automatización: Workflows de GitHub Actions
 La automatización es un componente esencial para garantizar la eficiencia del equipo. Los **workflows de GitHub Actions** manejan tareas como:
 - Ejecución de pruebas unitarias e integración en cada commit.
 - Construcción y despliegue del sistema en los entornos de desarrollo y producción.
@@ -277,7 +342,7 @@ La automatización es un componente esencial para garantizar la eficiencia del e
 Estos workflows están configurados para ejecutarse automáticamente al realizar cambios en las ramas principales (`main` y `develop`), brindando retroalimentación inmediata sobre el impacto de los cambios realizados.
 
     
-#### 5. Contenedores: Docker y Docker Compose
+#### Contenedores: Docker y Docker Compose
 El uso de **Docker** asegura que el entorno de desarrollo y prueba sea consistente en todas las máquinas del equipo. Los desarrolladores pueden levantar servicios como bases de datos, servidores web y aplicaciones utilizando **Docker Compose**, lo que simplifica la configuración inicial y evita conflictos entre entornos.
 
 Por ejemplo, un archivo `docker-compose.yml` puede levantar instancias de PostgreSQL, un servidor NGINX y la aplicación Python con un solo comando:
@@ -285,7 +350,7 @@ Por ejemplo, un archivo `docker-compose.yml` puede levantar instancias de Postgr
 
 Esta configuración no solo simplifica el desarrollo local, sino que también se utiliza en las pruebas de integración para garantizar que todos los componentes del sistema interactúen correctamente.
 
-#### 6.Vagrant
+#### Vagrant
 **Vagrant** es una herramienta utilizada para crear entornos virtualizados homogéneos. Este enfoque es especialmente útil para configurar entornos de desarrollo en sistemas operativos diferentes, asegurando que todos los desarrolladores trabajen en un entorno idéntico, independientemente de su plataforma local.
 
 La configuración de Vagrant incluye:
@@ -300,7 +365,8 @@ La configuración descrita presenta múltiples ventajas para el equipo:
 - **Calidad:** Las pruebas automatizadas y la revisión de calidad del código aseguran que los cambios sean estables y cumplan con los estándares establecidos.
 - **Escalabilidad:** Al utilizar PostgreSQL y herramientas de pruebas de carga, el sistema está preparado para manejar un crecimiento en usuarios y datos.
 
-## Instalación del entorno
+
+### Instalación del entorno
 Hay 3 maneras disponibles de instalar el proyecto:
 - **Instalación Manual**
  
@@ -358,8 +424,7 @@ Una vez dentro del directorio deberá acceder al directorio de Vagrant e iniciar
 
 Este comando configurará automáticamente el entorno necesario para el proyecto y podrá acceder a la página a través de [localhost](localhost:5000).
 
-
-## Ejecución de Pruebas
+### Ejecución de Pruebas
 
 A continuación, se señalas las opciones de comandos disponibles para ejecutar los distintos tipos de pruebas:
 
@@ -379,6 +444,7 @@ A continuación, se señalas las opciones de comandos disponibles para ejecutar 
 
 `rosemary locust`
 
+---
 
 ## Ejercicio de propuesta de cambio
 ### Cambio Propuesto
@@ -399,6 +465,8 @@ Añadir notificaciones para informar a los usuarios sobre nuevos datasets en sus
 
 - **Integración y Despliegue**: Revisar pull request.
                           Fusionar y desplegar con Render. 
+
+---
 
 ## Conclusiones y trabajo futuro
 Hemos llegado a diversas conclusiones relacionadas con temas como el trabajo en equipo, la gestión del código o tecnologías relacionadas con el despliegue y automatización.
