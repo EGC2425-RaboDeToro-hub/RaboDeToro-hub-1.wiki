@@ -58,6 +58,7 @@ Se establecen políticas claras para asegurar la cohesión y calidad del código
 - **Gestión de ramas**: Uso del modelo GitFlow, con ramas específicas para funcionalidades (feature), correcciones críticas (hotfix), desarrollo (develop) y producción (main).
 - **Commits**: Aplicación de estándares como Conventional Commits para mensajes claros y consistentes.
 - **Pull Requests**: Revisión por pares obligatoria antes de fusionar cambios, garantizando calidad y reduciendo errores.
+- **Issues**: Título breve con una breve descripción, asignada a un colaborador y clasificada con etiquetas.
 - **Estilo de Código**: Código limpio y bien comentado, con nombres descriptivos y funciones atómicas.
 
 ---
@@ -267,6 +268,16 @@ Cada cambio en el código se somete a un proceso de revisión por pares antes de
 Este sistema asegura que cada cambio sea revisado desde múltiples perspectivas, lo que reduce errores y mejora la calidad general del proyecto.
         Revisión obligatoria por al menos un miembro del equipo.
         Resolución de conflictos antes de fusionar.
+
+#### Política de Issues:
+Todas las Issues deben seguir estas pautas:
+- **Estructura**:
+  - **Título**:  Breve texto en español que resume el objetivo principal. Las Issues asociadas a Work Items (WI) deben nombrarse como `WI-nombre del workitem.`
+  - **Descripción**: Texto de 30-40 palabras en inglés que detalla la funcionalidad o tarea de la Issue.
+  - **Asignees**: Miembro del equipo, usuario de GitHub, encargado de la Issue.
+  - **Labels**: Etiquetas que clasifican la Issue según prioridad y tipo.
+  - **Development**: Rama de desarrollo asociada a la Issue.
+  - **Milestone**: Milestone del proyecto al que pertenece (M1, M2, M3).
 
 
 #### Política de Código
