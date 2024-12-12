@@ -46,73 +46,25 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ## Resumen ejecutivo 
 
-Este documento detalla el desarrollo, implementación y gestión del proyecto **RaboDeToro-hub**, una plataforma diseñada una plataforma diseñada para la interacción y gestión de datos comunitarios. Se abordan aspectos clave como la metodología ágil, políticas de equipo, flujos de trabajo, entorno de desarrollo, instalación, pruebas, una propuesta de mejora y las conclusiones obtenidas.
+El proyecto RaboDeToro-hub es una plataforma diseñada para la interacción y gestión de datos comunitarios, cuyo desarrollo e implementación se llevaron a cabo siguiendo prácticas modernas y eficientes. Este documento resume los aspectos clave del proyecto, incluyendo las metodologías de trabajo, políticas de equipo, flujos operativos, entorno de desarrollo, procesos de instalación, ejecución de pruebas, una propuesta de mejora y las conclusiones alcanzadas.
 
-### Metodologías de Desarrollo 
+Para el desarrollo, se adoptó una metodología ágil que permitió la entrega iterativa de funcionalidades mediante milestones y Work Items (WIs). La gestión de tareas se centralizó en GitHub Projects, lo que facilitó el seguimiento del progreso y la resolución de bloqueos. Este enfoque garantizó flexibilidad ante cambios, alineación con los objetivos del proyecto y retroalimentación constante de los usuarios, lo que permitió mejorar de manera continua tanto el producto como el proceso de desarrollo.
 
-El proyecto adopta una metodología ágil que permite la entrega iterativa de funcionalidades mediante **milestones** y **Work Items** (WIs). GitHub Projects centraliza la gestión de tareas, facilitando el seguimiento del progreso y la resolución de bloqueos. Esta metodología garantiza flexibilidad ante cambios, alineación con los objetivos del proyecto y una retroalimentación continua de los usuarios.
+El equipo estableció políticas claras para garantizar la cohesión y calidad del código. Se utilizó el modelo GitFlow, organizando las ramas en categorías como funcionalidades (feature), correcciones urgentes (hotfix), desarrollo (develop) y producción (main). Además, se aplicaron estándares como Conventional Commits para asegurar mensajes consistentes y claros en los commits. Las pull requests pasaron por revisiones obligatorias por pares antes de su integración, lo que ayudó a mantener un código limpio y reducir errores. Los issues se diseñaron con títulos concisos, descripciones claras y etiquetas específicas, asignando responsables para su resolución. También se priorizó un estilo de código bien comentado, con funciones atómicas y nombres descriptivos.
 
-### Políticas del Equipo
-Se establecen políticas claras para asegurar la cohesión y calidad del código:
+El flujo de trabajo se estructuró en etapas definidas que incluían planificación, desarrollo, pruebas, revisión, fusión y despliegue. La planificación se llevó a cabo mediante la creación de WIs detallados en GitHub. Durante el desarrollo, se utilizó un sistema de commits atómicos en ramas específicas. Las pruebas incluyeron análisis unitarios, de integración, funcionales y de carga, utilizando herramientas como pytest, Selenium y Locust. Las pull requests fueron revisadas cuidadosamente antes de su integración, y el despliegue se automatizó mediante workflows de GitHub Actions. Un ejemplo práctico de este flujo de trabajo fue la implementación de la funcionalidad "Ordenar datasets por fecha", que demostró la eficacia del enfoque empleado.
 
-- **Gestión de ramas**: Uso del modelo GitFlow, con ramas específicas para funcionalidades (feature), correcciones críticas (hotfix), desarrollo (develop) y producción (main).
-- **Commits**: Aplicación de estándares como Conventional Commits para mensajes claros y consistentes.
-- **Pull Requests**: Revisión por pares obligatoria antes de fusionar cambios, garantizando calidad y reduciendo errores.
-- **Issues**: Título breve con una breve descripción, asignada a un colaborador y clasificada con etiquetas.
-- **Estilo de Código**: Código limpio y bien comentado, con nombres descriptivos y funciones atómicas.
+El entorno de trabajo se diseñó para garantizar consistencia, eficiencia y escalabilidad. Se utilizó Visual Studio Code como IDE principal, optimizado con extensiones para Python y Docker. Para la gestión de bases de datos, se empleó PostgreSQL en entornos de producción y SQLite en desarrollo local. Las pruebas se integraron en el flujo de trabajo mediante herramientas como pytest, Selenium y Locust. Además, se implementaron contenedores Docker y entornos virtualizados con Vagrant para replicar configuraciones consistentes. Este enfoque facilitó la colaboración entre los miembros del equipo, redujo errores de configuración y aseguró un rendimiento estable.
 
----
+Para la instalación del proyecto, se ofrecieron tres métodos: instalación manual mediante la clonación del repositorio, instalación automática a través de un script (setup.sh) y configuración mediante Vagrant utilizando Ansible. Estos métodos permitieron que tanto usuarios técnicos como no técnicos pudieran implementar la plataforma de manera efectiva.
 
-### Flujo de Trabajo
-El flujo de trabajo consta de:
+El proyecto integró pruebas en múltiples niveles para garantizar su calidad y funcionalidad. Las pruebas unitarias se enfocaron en validar módulos individuales, mientras que las pruebas de cobertura evaluaron el alcance del código implementado. Las pruebas funcionales, automatizadas con Selenium, garantizaron que la interfaz gráfica funcionara correctamente. Por último, las pruebas de carga, realizadas con Locust, simularon usuarios concurrentes para evaluar el desempeño bajo condiciones reales.
 
-- **Planificación**: Creación de WIs detallados en GitHub.
-- **Desarrollo**: Uso de ramas específicas y commits atómicos.
-- **Pruebas**: Pruebas unitarias, de integración, funcionales y de carga con herramientas como **pytest**, **Selenium** y **Locust**.
-- **Revisión y Fusión**: Pull requests revisadas y aprobadas antes de fusionar.
-- **Despliegue**: Automatización del despliegue con **workflows** de GitHub Actions.
-- **Ejemplo práctico**: La funcionalidad "Ordenar datasets por fecha" incluye la planificación, desarrollo, pruebas y despliegue automatizado.
+Como propuesta de mejora, se sugirió implementar un sistema de notificaciones que informe a los usuarios sobre nuevos datasets en sus comunidades. Esta mejora incluiría la creación de una tabla notifications en la base de datos, el desarrollo de lógica específica en el controlador, el diseño de una sección en la interfaz para mostrar las notificaciones y pruebas funcionales y de rendimiento para validar su implementación. La integración de esta funcionalidad seguiría el flujo establecido de revisiones de PR y despliegue automatizado.
 
-### Entorno de Trabajo
-El entorno está diseñado para garantizar consistencia, eficiencia y escalabilidad:
+En las conclusiones, se destacó la importancia del trabajo colaborativo, la planificación estratégica y el uso de herramientas modernas como Docker y GitHub Actions para la integración y el despliegue continuo (CI/CD). El proyecto permitió al equipo adquirir habilidades avanzadas y adoptar mejores prácticas en la gestión de código, la automatización de tareas y la colaboración. Sin embargo, se identificaron áreas de mejora, como la optimización de la infraestructura para garantizar escalabilidad y la gestión robusta de migraciones de bases de datos.
 
-- **IDE**: Visual Studio Code con extensiones para Python y Docker.
-- **Bases de Datos**: PostgreSQL en producción y SQLite en desarrollo.
-- **Pruebas**: Integración de pytest, Selenium y Locust.
-- **Automatización**: Workflows de GitHub Actions para CI/CD.
-- **Contenedores y Virtualización**: Uso de Docker y Vagrant para replicar entornos consistentes.
-- **Ventajas**: Facilita la colaboración, reduce errores de configuración y asegura un rendimiento estable.
-
-### Instalación del Proyecto
-Se ofrecen tres métodos para instalar el entorno:
-
-- **Instalación Manual**: Clonar el repositorio y seguir la documentación oficial.
-- **Instalación Automática**: Uso de un script (setup.sh) para automatizar el proceso.
-- **Instalación con Vagrant**: Configuración mediante una máquina virtual automatizada con Ansible.
-
-### Ejecución de Pruebas 
-El proyecto incluye comandos específicos para ejecutar diferentes tipos de pruebas:
-
-- **Unitarias**: Validan módulos individuales.
-- **Cobertura**: Evalúan la calidad del código.
-- **Funcionales**: Automatizadas con Selenium para probar la interfaz de usuario.
-- **Carga**: Simulación de usuarios concurrentes con Locust.
-
-### Propuesta de Cambio
-Se propone implementar notificaciones para informar a los usuarios sobre nuevos datasets en sus comunidades. Los pasos incluyen:
-
-- **Modelo**: Añadir una tabla notifications.
-- **Controlador**: Lógica para gestionar notificaciones.
-- **Vistas**: Sección para mostrar notificaciones.
-- **Pruebas**: Validación funcional y de rendimiento.
-- **Integración**: Revisión de pull requests y despliegue automático.
-
-### Conclusiones y Trabajo Futuro
-El proyecto resalta la importancia del trabajo colaborativo, la planificación estratégica y el uso de herramientas modernas como Docker y workflows CI/CD.
-
-Se identificaron áreas clave para mejorar en proyectos futuros, como la gestión de migraciones de bases de datos y la optimización de la infraestructura para garantizar escalabilidad y calidad.
-
-El equipo ha adquirido habilidades y prácticas que fortalecen su capacidad para enfrentar desafíos en futuros desarrollos tecnológicos.
+En resumen, el proyecto RaboDeToro-hub representa un ejemplo exitoso de desarrollo colaborativo en un entorno ágil, utilizando herramientas modernas y técnicas de programación avanzadas. Los aprendizajes obtenidos durante su desarrollo preparan al equipo para enfrentar desafíos más complejos en futuros proyectos tecnológicos.
 
 ---
 
@@ -332,8 +284,7 @@ VS Code también está configurado con ajustes específicos del proyecto, como t
 
 #### Base de Datos
 El proyecto utiliza dos bases de datos en diferentes etapas del desarrollo:
-- **PostgreSQL:** Es la base de datos utilizada en el entorno de producción. Esta base de datos se seleccionó por su robustez, escalabilidad y características avanzadas, como transacciones ACID.
-- **SQLite:** Es la base de datos en el entorno de desarrollo. SQLite es ideal en esta etapa por ser liviana y no requerir configuraciones complejas, lo que acelera el proceso de desarrollo.
+- **Mariadb:** Es la base de datos utilizada en el entorno de producción y desarrollo. Esta base de datos se seleccionó por su robustez, escalabilidad y características avanzadas, como transacciones ACID.
 
 #### Pruebas
 Para asegurar la calidad del código y el correcto funcionamiento de las funcionalidades, el proyecto incluye un conjunto robusto de herramientas de prueba, que cubren diferentes niveles de verificación:
