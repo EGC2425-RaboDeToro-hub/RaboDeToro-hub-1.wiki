@@ -23,8 +23,8 @@ G1: Evolución y Gestión de la Configuración<br>
 |Total de reuniones: 5|
 |Total de reuniones presenciales: 3|
 |Total de reuniones virtuales: 4|
-|Total de tiempo empleado en reuniones presenciales: 2h 04min|
-|Total de tiempo empleado en reuniones virtuales: 1h 22min|
+|Total de tiempo empleado en reuniones presenciales: 5h 43 min|
+|Total de tiempo empleado en reuniones virtuales: 3h 47 min|
 
 
 <h1>ACTAS</h1>
