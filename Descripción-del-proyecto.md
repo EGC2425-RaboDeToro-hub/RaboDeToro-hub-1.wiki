@@ -30,7 +30,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Mesa Pérez, Virginia](https://github.com/virmesper) | 43h08min | 49 | YY | 20 | 3 | Improve Search
 [Moreno Moguel, Juan Antonio](https://github.com/JuanAntonioMorenoMoguel) | 49h21min | 34 | 3094 | 35 | 9 | Create Communities y fakenodo
-[Morgado Prudencio, José María](https://github.com/josemorgado) | HH | XX | YY | ZZ | II | Remember My Password 
+[Morgado Prudencio, José María](https://github.com/josemorgado) | 29h49min | 10 | 1815 | 7 | 3 | Remember My Password 
 [Reyes Apresa, Mario](https://github.com/marioreyesapresa) | HH | XX | YY | ZZ | II | Download All Datasets 
 [Sánchez Gómez, Paula](https://github.com/paulasanchezg) | 43h01min | XX | YY | 14 | 4 | Filtering Advancing 
 [Suárez Linares, Paula María](https://github.com/pausualin) | HH | XX | YY | ZZ | II | View User Profile 
