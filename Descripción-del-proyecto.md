@@ -34,7 +34,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item |
 [Morgado Prudencio, José María](https://github.com/josemorgado) | 29h49min | 10 | 1815 | 7 | 3 | Remember My Password 
 [Reyes Apresa, Mario](https://github.com/marioreyesapresa) | 37h45min | 49 | 844 | 10 | 6 | Download All Datasets 
 [Sánchez Gómez, Paula](https://github.com/paulasanchezg) | 43h52min | 26 | 4879 | 14 | 7 | Filtering Advancing 
-[Suárez Linares, Paula María](https://github.com/pausualin) | HH | XX | YY | ZZ | II | View User Profile 
+[Suárez Linares, Paula María](https://github.com/pausualin) | 35h20min | 6 | 158 | 1 | 5 | View User Profile 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
